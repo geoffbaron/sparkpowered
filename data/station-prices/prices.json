@@ -1,0 +1,1724 @@
+{
+ "anker-solix-bp2000-gen2": {
+  "makerUsd": {
+   "v": null,
+   "src": "https://www.ankersolix.com/products/c2000-gen2-expansion-battery",
+   "variant": null,
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "anker-solix-bp3000": {
+  "makerUsd": {
+   "v": null,
+   "src": "https://www.ankersolix.com/products/bp3000-expansion-battery-for-f3000",
+   "variant": null,
+   "available": null,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "anker-solix-bp3800": {
+  "makerUsd": {
+   "v": null,
+   "src": "https://www.ankersolix.com/products/bp3800-expansion-battery",
+   "variant": null,
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "anker-solix-bp5000": {
+  "makerUsd": {
+   "v": null,
+   "src": "https://www.ankersolix.com/products/bp5000-expansion-battery",
+   "variant": null,
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "anker-solix-c1000-gen2": {
+  "makerUsd": {
+   "v": null,
+   "src": "https://www.ankersolix.com/products/c1000-gen2",
+   "variant": null,
+   "available": null,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "anker-solix-c2000-gen2": {
+  "makerUsd": {
+   "v": 1199.99,
+   "src": "https://www.ankersolix.com/collections/all-products",
+   "variant": "default",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "anker-solix-c300": {
+  "makerUsd": {
+   "v": null,
+   "src": "https://www.ankersolix.com/products/c300",
+   "variant": null,
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "anker-solix-c300-dc": {
+  "makerUsd": {
+   "v": null,
+   "src": "https://www.ankersolix.com/products/c300-dc",
+   "variant": null,
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "anker-solix-f3000": {
+  "makerUsd": {
+   "v": null,
+   "src": "https://www.ankersolix.com/products/f3000",
+   "variant": null,
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "anker-solix-f3800-plus": {
+  "makerUsd": {
+   "v": null,
+   "src": "https://www.ankersolix.com/products/f3800-plus",
+   "variant": null,
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "anker-solix-s2000": {
+  "makerUsd": {
+   "v": 999.99,
+   "src": "https://www.ankersolix.com/products/s2000-portable-power-station",
+   "variant": "default",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "anker-solix-s5000": {
+  "makerUsd": {
+   "v": 3599.99,
+   "src": "https://www.ankersolix.com/products/s5000-portable-power-station",
+   "variant": "default",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-ac180": {
+  "makerUsd": {
+   "v": 499.0,
+   "src": "https://www.bluettipower.com/products/ac180",
+   "variant": "AC180 | 1800W, 1152Wh, Portable Power Station",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 549.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-ac200l": {
+  "makerUsd": {
+   "v": 899.0,
+   "src": "https://www.bluettipower.com/products/ac200l-portable-power-station",
+   "variant": "AC200L",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-ac200max": {
+  "makerUsd": {
+   "v": 1199.0,
+   "src": "https://www.bluettipower.com/products/ac200max-power-station",
+   "variant": "AC200MAX | 2,200W 2,048Wh",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1699.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-ac70p": {
+  "makerUsd": {
+   "v": 469.0,
+   "src": "https://www.bluettipower.com/products/bluetti-ac70p",
+   "variant": "AC70P | 1000W, 864Wh Power Station",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-apex-200": {
+  "makerUsd": {
+   "v": 1199.0,
+   "src": "https://www.bluettipower.com/products/apex-200-expandable-power-station",
+   "variant": "Apex 200",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1399.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-apex-300": {
+  "makerUsd": {
+   "v": 1699.0,
+   "src": "https://www.bluettipower.com/products/apex-300-home-battery-backup",
+   "variant": "Apex 300",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-b230": {
+  "makerUsd": {
+   "v": 999.0,
+   "src": "https://www.bluettipower.com/products/b230-battery-pack",
+   "variant": "Default Title",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1299.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-b300k": {
+  "makerUsd": {
+   "v": 1099.0,
+   "src": "https://www.bluettipower.com/products/bluetti-b300k-expansion-battery",
+   "variant": "B300K Expansion Battery | 2,764.8Wh",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1699.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-b500k": {
+  "makerUsd": {
+   "v": 1999.0,
+   "src": "https://www.bluettipower.com/products/b500k-expansion-battery",
+   "variant": "B500K for Apex 300/200",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-b80": {
+  "makerUsd": {
+   "v": 499.0,
+   "src": "https://www.bluettipower.com/products/b80",
+   "variant": "B80P | 806Wh Expansion Battery",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 699.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-elite-10-mini": {
+  "makerUsd": {
+   "v": 129.99,
+   "src": "https://www.bluettipower.com/products/elite-10-mini-portable-power-station",
+   "variant": "Gray",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-elite-100-mini": {
+  "makerUsd": {
+   "v": 429.0,
+   "src": "https://www.bluettipower.com/products/elite-100-mini-portable-power-station",
+   "variant": "Elite 100 mini",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-elite-100-v2": {
+  "makerUsd": {
+   "v": 549.0,
+   "src": "https://www.bluettipower.com/products/elite-100-v2-portable-power-station",
+   "variant": "Elite 100 V2",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-elite-200-v2": {
+  "makerUsd": {
+   "v": 949.0,
+   "src": "https://www.bluettipower.com/products/elite-200-v2-portable-power-station",
+   "variant": "Default Title",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-elite-30-mini": {
+  "makerUsd": {
+   "v": 249.99,
+   "src": "https://www.bluettipower.com/products/elite-30-mini-portable-power-station",
+   "variant": "Elite 30 mini",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-elite-30-v2": {
+  "makerUsd": {
+   "v": 299.99,
+   "src": "https://www.bluettipower.com/products/elite-30-v2-portable-power-station",
+   "variant": "Elite 30 V2",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-elite-300": {
+  "makerUsd": {
+   "v": 1299.0,
+   "src": "https://www.bluettipower.com/products/elite-300-portable-power-station",
+   "variant": "Elite 300",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-elite-400": {
+  "makerUsd": {
+   "v": 1499.0,
+   "src": "https://www.bluettipower.com/products/elite-400-portable-power-station",
+   "variant": "Elite 400",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-pioneer-na": {
+  "makerUsd": {
+   "v": 899.0,
+   "src": "https://www.bluettipower.com/products/sodium-ion-battery-pioneer-na",
+   "variant": "Pioneer Na",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-premium-100-v2": {
+  "makerUsd": {
+   "v": 849.0,
+   "src": "https://www.bluettipower.com/products/bluetti-premium-100-v2-portable-power-station",
+   "variant": "Premium 100 V2| 2,000W 1,024Wh",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-premium-200-v2": {
+  "makerUsd": {
+   "v": 1549.0,
+   "src": "https://www.bluettipower.com/products/bluetti-premium-200-v2-portable-power-station",
+   "variant": "Premium 200 V2| 2,700W 2,073.6Wh",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "dji-power-1000-v2": {
+  "makerUsd": {
+   "v": 699,
+   "src": "https://store.dji.com/product/dji-power-1000-v2-power-station",
+   "variant": "default",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "dji-power-2000": {
+  "makerUsd": {
+   "v": 1299,
+   "src": "https://store.dji.com/product/dji-power-2000",
+   "variant": "default",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1899,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "dji-power-expansion-battery-2000": {
+  "makerUsd": {
+   "v": 699,
+   "src": "https://store.dji.com/product/dji-power-expansion-battery-2000",
+   "variant": "default",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 969,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-delta-2-max": {
+  "makerUsd": {
+   "v": 1029.0,
+   "src": "https://us.ecoflow.com/products/delta-2-max-portable-power-station",
+   "variant": "DELTA 2 Max Portable Power Station",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1299.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-delta-2-max-smart-extra-battery": {
+  "makerUsd": {
+   "v": 899.0,
+   "src": "https://us.ecoflow.com/products/delta-2-max-smart-extra-battery",
+   "variant": "DELTA 2 Max Smart Extra Battery",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-delta-3": {
+  "makerUsd": {
+   "v": 599.0,
+   "src": "https://us.ecoflow.com/products/delta-3-portable-power-station",
+   "variant": "DELTA 3",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 699.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-delta-3-classic": {
+  "makerUsd": {
+   "v": 479.0,
+   "src": "https://us.ecoflow.com/products/delta-3-classic-portable-power-station",
+   "variant": "DELTA 3 Classic (1024Wh)",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 599.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-delta-3-max": {
+  "makerUsd": {
+   "v": 899.0,
+   "src": "https://us.ecoflow.com/products/ecoflow-delta-3-max-portable-power-station-2048wh",
+   "variant": "DELTA 3 Max Portable Power Station (2048Wh)",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1199.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-delta-3-max-plus": {
+  "makerUsd": {
+   "v": 1199.0,
+   "src": "https://us.ecoflow.com/products/ecoflow-delta-3-max-plus-portable-power-station-2048wh",
+   "variant": "DELTA 3 Max Plus Portable Power Station (2048Wh)",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1599.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-delta-3-max-plus-smart-extra-battery": {
+  "makerUsd": {
+   "v": 899.0,
+   "src": "https://us.ecoflow.com/products/delta-3-max-plus-smart-extra-battery",
+   "variant": "DELTA 3 Max Plus (2048Wh) Smart Extra Battery",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1329.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-delta-3-plus": {
+  "makerUsd": {
+   "v": 719.0,
+   "src": "https://us.ecoflow.com/products/delta-3-plus-portable-power-station",
+   "variant": "DELTA 3 Plus",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 799.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-delta-3-ultra": {
+  "makerUsd": {
+   "v": 1369.0,
+   "src": "https://us.ecoflow.com/products/ecoflow-delta-3-ultra-portable-power-station-3072wh",
+   "variant": "DELTA 3 Ultra Portable Power Station (3072Wh)",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1599.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-delta-3-ultra-plus": {
+  "makerUsd": {
+   "v": 1599.0,
+   "src": "https://us.ecoflow.com/products/ecoflow-delta-3-ultra-plus-portable-power-station-3072wh",
+   "variant": "DELTA 3 Ultra Plus (3072Wh)",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 2199.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-delta-3000-gen4": {
+  "makerUsd": {
+   "v": 1299.0,
+   "src": "https://us.ecoflow.com/products/delta-3000-gen4",
+   "variant": "DELTA 3000 Gen4",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1699.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-delta-3800-gen4": {
+  "makerUsd": {
+   "v": 1699.0,
+   "src": "https://us.ecoflow.com/products/delta-3800-gen4",
+   "variant": "DELTA 3800 Gen4",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 2199.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-delta-pro-3": {
+  "makerUsd": {
+   "v": 2799.0,
+   "src": "https://us.ecoflow.com/products/delta-pro-3-portable-power-station",
+   "variant": "DELTA Pro 3",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 3299.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-delta-pro-3-smart-extra-battery": {
+  "makerUsd": {
+   "v": 1899.0,
+   "src": "https://us.ecoflow.com/products/delta-pro-3-extra-battery",
+   "variant": "DELTA Pro 3 Extra Battery",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-delta-pro-ultra": {
+  "makerUsd": {
+   "v": 4399.0,
+   "src": "https://us.ecoflow.com/products/delta-pro-ultra",
+   "variant": "DELTA Pro Ultra (1 \u00d7 Inverter + 1 \u00d7 Battery)",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 5799.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-delta-pro-ultra-series-smart-extra-battery": {
+  "makerUsd": {
+   "v": 2399.0,
+   "src": "https://us.ecoflow.com/products/delta-pro-ultra-x-smart-extra-battery",
+   "variant": "1 x DELTA Pro Ultra Series Smart Extra Battery",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 3299.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-delta-pro-ultra-x": {
+  "makerUsd": {
+   "v": 8199.0,
+   "src": "https://us.ecoflow.com/products/delta-pro-ultra-x",
+   "variant": "DELTA Pro Ultra X (1 x Inverter + 2 x Batteries)",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-river-2-pro": {
+  "makerUsd": {
+   "v": 369.0,
+   "src": "https://us.ecoflow.com/products/river-2-pro-portable-power-station",
+   "variant": "RIVER 2 Pro",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 529.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-river-260-gen4": {
+  "makerUsd": {
+   "v": 229.0,
+   "src": "https://us.ecoflow.com/products/river-260-gen-4",
+   "variant": "RIVER 260 Gen4",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 399.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-river-520-gen4": {
+  "makerUsd": {
+   "v": 309.0,
+   "src": "https://us.ecoflow.com/products/river-520-gen-4",
+   "variant": "RIVER 520 Gen4 Portable Power Station",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 569.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-trail-200-dc": {
+  "makerUsd": {
+   "v": 109.0,
+   "src": "https://us.ecoflow.com/products/trail-series",
+   "variant": "TRAIL 200 DC (192Wh)",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-trail-300-dc": {
+  "makerUsd": {
+   "v": 159.0,
+   "src": "https://us.ecoflow.com/products/trail-series",
+   "variant": "TRAIL 300 DC\uff08288Wh\uff09",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 250.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "fossibot-f1800": {
+  "makerUsd": {
+   "v": 399.0,
+   "src": "https://www.fossibot.com/products/fossibot-f1800",
+   "variant": "US Version",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 599.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "fossibot-f2400": {
+  "makerUsd": {
+   "v": 669.0,
+   "src": "https://www.fossibot.com/products/fossibot-f2400",
+   "variant": "US Version / Black",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1699.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "fossibot-f3600-pro": {
+  "makerUsd": {
+   "v": 1199.0,
+   "src": "https://www.fossibot.com/products/fossibot-f3600-pro",
+   "variant": "US Version",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 2899.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "fossibot-f7200": {
+  "makerUsd": {
+   "v": 3299.0,
+   "src": "https://www.fossibot.com/products/fossibot-f7200",
+   "variant": "US Version",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 3999.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "fossibot-fb3840": {
+  "makerUsd": {
+   "v": null,
+   "src": "https://www.fossibot.com/products/fossibot-fb3840",
+   "variant": "EU Version",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "goalzero-tank-pro-4000": {
+  "makerUsd": {
+   "v": 1999.95,
+   "src": "https://goalzero.com/products/tank-pro-4000-lifepo4-battery",
+   "variant": "Default Title",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1999.95,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "goalzero-yeti-1000": {
+  "makerUsd": {
+   "v": 1199.95,
+   "src": "https://goalzero.com/products/new-yeti-1000-portable-power-station-lfp-battery",
+   "variant": "Default Title",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1199.95,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "goalzero-yeti-1500": {
+  "makerUsd": {
+   "v": 1499.95,
+   "src": "https://goalzero.com/products/yeti-1500-portable-power-station-lifepo4-battery",
+   "variant": "Default Title",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1499.95,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "goalzero-yeti-300": {
+  "makerUsd": {
+   "v": 349.95,
+   "src": "https://goalzero.com/products/yeti-300-portable-power-station-lifepo4-battery",
+   "variant": "Default Title",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 349.95,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "goalzero-yeti-500": {
+  "makerUsd": {
+   "v": 499.95,
+   "src": "https://goalzero.com/products/yeti-500-portable-power-station-lfp-battery",
+   "variant": "Default Title",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 499.95,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "goalzero-yeti-700": {
+  "makerUsd": {
+   "v": 699.95,
+   "src": "https://goalzero.com/products/yeti-700-portable-power-station-lfp-batteries",
+   "variant": "Default Title",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 699.95,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "goalzero-yeti-pro-4000": {
+  "makerUsd": {
+   "v": 3999.95,
+   "src": "https://goalzero.com/products/yeti-pro-4000-power-station",
+   "variant": "Default Title",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 3999.95,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "jackery-battery-pack-2000-plus-v2": {
+  "makerUsd": {
+   "v": 999,
+   "src": "https://www.jackery.com/products/jackery-battery-pack-homepower-2000-plus-v2",
+   "variant": "Default Title",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 999,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "jackery-battery-pack-3600-plus": {
+  "makerUsd": {
+   "v": 1499,
+   "src": "https://www.jackery.com/products/jackery-battery-pack-3600",
+   "variant": "Default Title",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1499,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "jackery-battery-pack-5000-plus": {
+  "makerUsd": {
+   "v": 2899,
+   "src": "https://www.jackery.com/products/jackery-battery-pack-5000-plus",
+   "variant": "Default Title",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 2899,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "jackery-explorer-100-plus": {
+  "makerUsd": {
+   "v": 149,
+   "src": "https://www.jackery.com/products/jackery-explorer-100-plus-portable-power-station",
+   "variant": "Explorer 100 Plus Portable Power Station",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "jackery-explorer-1000-v2": {
+  "makerUsd": {
+   "v": 559,
+   "src": "https://www.jackery.com/products/jackery-explorer-1000-v2",
+   "variant": "Black / Explorer 1000 v2 Portable Power Station",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 559,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "jackery-explorer-100d": {
+  "makerUsd": {
+   "v": 119,
+   "src": "https://www.jackery.com/products/jackery-explorer-100d-portable-power-station",
+   "variant": "Black / Explorer 100D Portable Power Station",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "jackery-explorer-1500-ultra": {
+  "makerUsd": {
+   "v": 1199,
+   "src": "https://www.jackery.com/products/jackery-explorer-1500-ultra-portable-power-station",
+   "variant": "Explorer 1500 Ultra Portable Power Station",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1199,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "jackery-explorer-1500-v2": {
+  "makerUsd": {
+   "v": 949,
+   "src": "https://www.jackery.com/products/jackery-explorer-1500-v2-portable-power-station",
+   "variant": "Explorer 1500 v2 Portable Power Station",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 949,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "jackery-explorer-2000-v2": {
+  "makerUsd": {
+   "v": 999,
+   "src": "https://www.jackery.com/products/jackery-explorer-2000-v2-portable-power-station",
+   "variant": "Explorer 2000 v2 Portable Power Station",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 999,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "jackery-explorer-240-v2": {
+  "makerUsd": {
+   "v": 249,
+   "src": "https://www.jackery.com/products/jackery-explorer-240-v2-portable-power-station",
+   "variant": "Default Title",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "jackery-explorer-300-v2": {
+  "makerUsd": {
+   "v": 299,
+   "src": "https://www.jackery.com/products/jackery-explorer-300-v2-portable-power-station",
+   "variant": "Explorer 300 v2 Portable Power Station",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 299,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "jackery-explorer-300d": {
+  "makerUsd": {
+   "v": 249,
+   "src": "https://www.jackery.com/products/jackery-explorer-300d-portable-power-station",
+   "variant": "Explorer 300D Portable Power Station",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 249,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "jackery-explorer-5000-plus": {
+  "makerUsd": {
+   "v": 3499,
+   "src": "https://www.jackery.com/products/jackery-explorer-5000-plus",
+   "variant": "Explorer 5000 Plus",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 3499,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "jackery-explorer-600-v2": {
+  "makerUsd": {
+   "v": 499,
+   "src": "https://www.jackery.com/products/jackery-explorer-600-v2-portable-power-station",
+   "variant": "Default Title",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 499,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "jackery-homepower-1000-plus-v2": {
+  "makerUsd": {
+   "v": 779,
+   "src": "https://www.jackery.com/products/jackery-homepower-1000-plus-v2",
+   "variant": "White / HomePower 1000 Plus v2",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 779,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "jackery-homepower-1000-v2": {
+  "makerUsd": {
+   "v": 649,
+   "src": "https://www.jackery.com/products/jackery-homepower-1000-v2",
+   "variant": "Black / HomePower 1000 v2",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 649,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "jackery-homepower-2000-plus-v2": {
+  "makerUsd": {
+   "v": 1199,
+   "src": "https://www.jackery.com/products/jackery-homepower-2000-plus-v2",
+   "variant": "HomePower 2000 Plus v2",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1199,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "jackery-homepower-3600-plus": {
+  "makerUsd": {
+   "v": 1899,
+   "src": "https://www.jackery.com/products/jackery-homepower-3600-plus",
+   "variant": "HomePower 3600 Plus",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1899,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "jackery-homepower-3600-pro-max": {
+  "makerUsd": {
+   "v": 2099,
+   "src": "https://www.jackery.com/products/jackery-homepower-3600-pro-max",
+   "variant": "HomePower 3600 Pro Max",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 2099,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "oupes-b2": {
+  "makerUsd": {
+   "v": 578,
+   "src": "https://www.oupes.com/products/b2-battery",
+   "variant": "B2 Multi-functional Battery",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 680,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "oupes-b2-v2": {
+  "makerUsd": {
+   "v": 500,
+   "src": "https://www.oupes.com/products/oupes-b2-v2-multi-functional-extra-battery",
+   "variant": "B2 V2 Multi-functional Battery",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 680,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "oupes-exodus-350": {
+  "makerUsd": {
+   "v": 299,
+   "src": "https://www.oupes.com/products/oupes-exodus-350-portable-power-station-350w-288wh",
+   "variant": "Exodus 350",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 299,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "oupes-exodus-700": {
+  "makerUsd": {
+   "v": 399,
+   "src": "https://www.oupes.com/products/oupes-exodus-700-portable-power-station-700w-576wh",
+   "variant": "Exodus 700",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 399,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "oupes-g5": {
+  "makerUsd": {
+   "v": 1190,
+   "src": "https://www.oupes.com/products/oupes-g5-extra-battery",
+   "variant": "G5 Extra Battery",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1400,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "oupes-guardian-6000-v2": {
+  "makerUsd": {
+   "v": 2699,
+   "src": "https://www.oupes.com/products/oupes-guardian-6000-v2-portable-power-station",
+   "variant": "Guardian 6000 V2 (Unit Only)",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 2699,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "oupes-mega-1": {
+  "makerUsd": {
+   "v": 509,
+   "src": "https://www.oupes.com/products/oupes-mega-1-home-backup-portable-power-station-2000w-1024wh",
+   "variant": "Mega 1 (Unit Only)",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 699,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "oupes-mega-1-lite": {
+  "makerUsd": {
+   "v": 489,
+   "src": "https://www.oupes.com/products/oupes-mega-1-lite-home-backup-portable-power-station-2000w-1024wh",
+   "variant": "Mega 1 Lite (Unit Only)",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 599,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "oupes-mega-2-v2": {
+  "makerUsd": {
+   "v": 1599,
+   "src": "https://www.oupes.com/products/oupes-mega-2-v2-home-backup-portable-power-station-2500w-2048wh",
+   "variant": "Mega 2 V2 (Unit Only)",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1599,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "pecron-e1000lfp": {
+  "makerUsd": {
+   "v": 399,
+   "src": "https://www.pecron.com/products/pecron-e1000lfp-portable-power-station-2000w-1024wh",
+   "variant": "E1000LFP",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 799,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "pecron-e1500lfp": {
+  "makerUsd": {
+   "v": 549,
+   "src": "https://www.pecron.com/products/pecron-e1500lfp-expandable-power-station-2200w-1536wh",
+   "variant": "E1500LFP",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1299,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "pecron-e2400lfp": {
+  "makerUsd": {
+   "v": 649,
+   "src": "https://www.pecron.com/products/pecron-e2400lfp-portable-power-station-2400w-2048wh",
+   "variant": "E2400LFP",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1499,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "pecron-e300lfp": {
+  "makerUsd": {
+   "v": 179,
+   "src": "https://www.pecron.com/products/pecron-e300lfp-portable-power-station-600w-288wh",
+   "variant": "E300LFP",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 299,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "pecron-e3600lfp": {
+  "makerUsd": {
+   "v": 999,
+   "src": "https://www.pecron.com/products/pecron-e3600lfp-portable-power-station-3600w-3072wh",
+   "variant": "E3600LFP / Without Trolley",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 2299,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "pecron-e3800lfp": {
+  "makerUsd": {
+   "v": 1399,
+   "src": "https://www.pecron.com/products/pecron-e3800lfp-portable-power-station-4200w-3840wh",
+   "variant": "E3800LFP",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 2399,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "pecron-e500lfp": {
+  "makerUsd": {
+   "v": 269,
+   "src": "https://www.pecron.com/products/pecron-e500lfp-portable-power-station-600w-576wh",
+   "variant": "E500LFP",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 329,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "pecron-ep3800-48v": {
+  "makerUsd": {
+   "v": 799,
+   "src": "https://www.pecron.com/products/pecron-ep3800-48v-expansion-battery-3840wh-for-e1500lfp-e3600lfp-e1000lfp-e2400lfp-f3000lfp",
+   "variant": "EP3800-48V",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1499,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "pecron-f1000lfp": {
+  "makerUsd": {
+   "v": 369,
+   "src": "https://www.pecron.com/products/pecron-f1000lfp-portable-power-station-1500w-960wh",
+   "variant": "F1000LFP",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 499,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "pecron-f2000lfp": {
+  "makerUsd": {
+   "v": 599,
+   "src": "https://www.pecron.com/products/pecron-f2000lfp-portable-power-station-2400w-1920wh",
+   "variant": "F2000LFP",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 999,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "pecron-f3000lfp": {
+  "makerUsd": {
+   "v": 899,
+   "src": "https://www.pecron.com/products/pecron-f3000lfp-portable-power-station-3600w-3072wh",
+   "variant": "F3000LFP / Without Cart",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1999,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "pecron-f5000lfp": {
+  "makerUsd": {
+   "v": 2399,
+   "src": "https://www.pecron.com/products/pecron-f5000lfp-portable-power-station",
+   "variant": "F5000LFP | Ships Early Jan",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 2999,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "pecron-fp5000-48v": {
+  "makerUsd": {
+   "v": 1299,
+   "src": "https://www.pecron.com/products/pecron-fp5000-48v-expansion-battery-3840wh-for-f5000lfp-pre-order",
+   "variant": "FP5000-48V",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1999,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "vtoman-extra-battery-1408": {
+  "makerUsd": {
+   "v": 379.99,
+   "src": "https://www.vtoman.com/products/vtoman-1408wh-extra-battery-compatible-with-flashspeed-1100",
+   "variant": "Default Title",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 799,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "vtoman-flashspeed-2400": {
+  "makerUsd": {
+   "v": 645.99,
+   "src": "https://www.vtoman.com/products/flashspeed-2400-portable-power-station",
+   "variant": "FlashSpeed 2400 Portable Power Station / US",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1599,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "vtoman-flashspeed-pro-3600": {
+  "makerUsd": {
+   "v": 1299.99,
+   "src": "https://www.vtoman.com/products/vtoman-flashspeed-pro-3600-power-station",
+   "variant": "VTOMAN FlashSpeed Pro 3600 Power Station",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 2900,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "vtoman-jump-1800": {
+  "makerUsd": {
+   "v": 499,
+   "src": "https://www.vtoman.com/products/vtoman-jump-1800-portable-power-station",
+   "variant": "Jump 1800 Portable Power Station",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1359,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "vtoman-jump-300": {
+  "makerUsd": {
+   "v": 169.99,
+   "src": "https://www.vtoman.com/products/vtoman-jump-300-portable-power-station",
+   "variant": "Jump 300",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 279.99,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "vtoman-jump-600x": {
+  "makerUsd": {
+   "v": 239.99,
+   "src": "https://www.vtoman.com/products/vtoman-jump-600x-v-beyond-portable-power-station",
+   "variant": "Jump 600X Portable Power Station",
+   "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 399,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "zendure-satellite-b4600": {
+  "makerUsd": {
+   "v": 1999.0,
+   "src": "https://zendure.com/products/zendure-satellite-battery",
+   "variant": "B4600",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 3599.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "zendure-satellite-b6400": {
+  "makerUsd": {
+   "v": 3499.0,
+   "src": "https://zendure.com/products/zendure-satellite-battery",
+   "variant": "B6400",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 5099.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "zendure-superbase-pro-1500": {
+  "makerUsd": {
+   "v": 1899.0,
+   "src": "https://zendure.com/products/superbase-pro-2000",
+   "variant": "SuperBase Pro 1500",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1799.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "zendure-superbase-pro-2000": {
+  "makerUsd": {
+   "v": 2199.0,
+   "src": "https://zendure.com/products/superbase-pro-2000",
+   "variant": "SuperBase Pro 2000",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 1999.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "zendure-superbase-v4600": {
+  "makerUsd": {
+   "v": 4999.0,
+   "src": "https://zendure.com/products/zendure-superbase-v",
+   "variant": "V4600 / 0",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 4999.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "zendure-superbase-v6400": {
+  "makerUsd": {
+   "v": 6999.0,
+   "src": "https://zendure.com/products/zendure-superbase-v",
+   "variant": "V6400 / 0",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": 6999.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ }
+}
