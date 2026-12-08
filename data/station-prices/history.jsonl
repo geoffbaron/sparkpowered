@@ -31,6 +31,15 @@
 {"id": "bluetti-b500k", "at": "2026-12-04", "store": "maker", "usd": 1999.0, "listUsd": null, "available": true, "src": "https://www.bluettipower.com/products/b500k-expansion-battery"}
 {"id": "bluetti-b230", "at": "2026-12-04", "store": "maker", "usd": 999.0, "listUsd": 1299.0, "available": false, "src": "https://www.bluettipower.com/products/b230-battery-pack"}
 {"id": "bluetti-b80", "at": "2026-12-04", "store": "maker", "usd": 499.0, "listUsd": 699.0, "available": false, "src": "https://www.bluettipower.com/products/b80"}
+{"id": "bluetti-ac70", "at": "2026-12-04", "store": "maker", "usd": 359.0, "listUsd": null, "available": false, "src": "https://www.bluettipower.com/products/ac70"}
+{"id": "bluetti-ac50b", "at": "2026-12-04", "store": "maker", "usd": 399.0, "listUsd": null, "available": false, "src": "https://www.bluettipower.com/products/ac50b"}
+{"id": "bluetti-ac50p", "at": "2026-12-04", "store": "maker", "usd": 339.0, "listUsd": null, "available": false, "src": "https://www.bluettipower.com/products/bluetti-ac50p-portable-power-station"}
+{"id": "bluetti-ac180p", "at": "2026-12-04", "store": "maker", "usd": 649.0, "listUsd": null, "available": false, "src": "https://www.bluettipower.com/products/ac180p"}
+{"id": "bluetti-ac200p-l", "at": "2026-12-04", "store": "maker", "usd": 1399.0, "listUsd": null, "available": false, "src": "https://www.bluettipower.com/products/ac200p-l"}
+{"id": "bluetti-ps72", "at": "2026-12-04", "store": "maker", "usd": 329.0, "listUsd": null, "available": false, "src": "https://www.bluettipower.com/products/bluetti-ps72-portable-power-station-700w-716wh"}
+{"id": "bluetti-handsfree-2", "at": "2026-12-04", "store": "maker", "usd": 399.0, "listUsd": null, "available": false, "src": "https://www.bluettipower.com/products/bluetti-handsfree-2-backpack-powerstation"}
+{"id": "bluetti-b210", "at": "2026-12-04", "store": "maker", "usd": 1499.0, "listUsd": null, "available": false, "src": "https://www.bluettipower.com/products/b210"}
+{"id": "bluetti-b500", "at": "2026-12-04", "store": "maker", "usd": 3999.0, "listUsd": null, "available": false, "src": "https://www.bluettipower.com/products/b500-expansion-battery"}
 {"id": "dji-power-1000-v2", "at": "2026-12-04", "store": "maker", "usd": 699, "listUsd": null, "available": false, "src": "https://store.dji.com/product/dji-power-1000-v2-power-station"}
 {"id": "dji-power-2000", "at": "2026-12-04", "store": "maker", "usd": 1299, "listUsd": 1899, "available": false, "src": "https://store.dji.com/product/dji-power-2000"}
 {"id": "dji-power-expansion-battery-2000", "at": "2026-12-04", "store": "maker", "usd": 699, "listUsd": 969, "available": false, "src": "https://store.dji.com/product/dji-power-expansion-battery-2000"}
@@ -56,6 +65,11 @@
 {"id": "ecoflow-delta-3-max-plus-smart-extra-battery", "at": "2026-12-04", "store": "maker", "usd": 899.0, "listUsd": 1329.0, "available": false, "src": "https://us.ecoflow.com/products/delta-3-max-plus-smart-extra-battery"}
 {"id": "ecoflow-delta-pro-3-smart-extra-battery", "at": "2026-12-04", "store": "maker", "usd": 1899.0, "listUsd": null, "available": false, "src": "https://us.ecoflow.com/products/delta-pro-3-extra-battery"}
 {"id": "ecoflow-delta-pro-ultra-series-smart-extra-battery", "at": "2026-12-04", "store": "maker", "usd": 2399.0, "listUsd": 3299.0, "available": true, "src": "https://us.ecoflow.com/products/delta-pro-ultra-x-smart-extra-battery"}
+{"id": "ecoflow-river-2-max-500", "at": "2026-12-08", "store": "maker", "usd": 319.0, "listUsd": null, "available": false, "src": "https://us.ecoflow.com/products/river-2-max-500-portable-power-station"}
+{"id": "ecoflow-river-2-240", "at": "2026-12-08", "store": "maker", "usd": 219.0, "listUsd": null, "available": false, "src": "https://us.ecoflow.com/products/river-2-240-portable-power-station"}
+{"id": "ecoflow-titan-5000", "at": "2026-12-08", "store": "maker", "usd": 3199.0, "listUsd": 4099.0, "available": true, "src": "https://us.ecoflow.com/products/ecoflow-titan-5000"}
+{"id": "ecoflow-titan-5000-plus", "at": "2026-12-08", "store": "maker", "usd": 3699.0, "listUsd": 4999.0, "available": true, "src": "https://us.ecoflow.com/products/ecoflow-titan-5000-plus"}
+{"id": "ecoflow-titan-5000-classic", "at": "2026-12-08", "store": "maker", "usd": 2399.0, "listUsd": 3299.0, "available": true, "src": "https://us.ecoflow.com/products/ecoflow-titan-5000-classic"}
 {"id": "fossibot-f1800", "at": "2026-12-04", "store": "maker", "usd": 399.0, "listUsd": 599.0, "available": false, "src": "https://www.fossibot.com/products/fossibot-f1800"}
 {"id": "fossibot-f2400", "at": "2026-12-04", "store": "maker", "usd": 669.0, "listUsd": 1699.0, "available": false, "src": "https://www.fossibot.com/products/fossibot-f2400"}
 {"id": "fossibot-f3600-pro", "at": "2026-12-04", "store": "maker", "usd": 1199.0, "listUsd": 2899.0, "available": false, "src": "https://www.fossibot.com/products/fossibot-f3600-pro"}
@@ -100,6 +114,8 @@
 {"id": "oupes-b2", "at": "2026-12-04", "store": "maker", "usd": 578, "listUsd": 680, "available": true, "src": "https://www.oupes.com/products/b2-battery"}
 {"id": "oupes-b2-v2", "at": "2026-12-04", "store": "maker", "usd": 500, "listUsd": 680, "available": true, "src": "https://www.oupes.com/products/oupes-b2-v2-multi-functional-extra-battery"}
 {"id": "oupes-g5", "at": "2026-12-04", "store": "maker", "usd": 1190, "listUsd": 1400, "available": true, "src": "https://www.oupes.com/products/oupes-g5-extra-battery"}
+{"id": "oupes-ups-1200", "at": "2026-12-08", "store": "maker", "usd": 499, "listUsd": 549, "available": true, "src": "https://www.oupes.com/products/oupes-ups-1200-ups-battery-368wh-1200w"}
+{"id": "oupes-ups-1800", "at": "2026-12-08", "store": "maker", "usd": 749, "listUsd": 799, "available": true, "src": "https://www.oupes.com/products/oupes-ups-1800-ups-battery-552wh-1800w"}
 {"id": "pecron-e300lfp", "at": "2026-12-04", "store": "maker", "usd": 179, "listUsd": 299, "available": false, "src": "https://www.pecron.com/products/pecron-e300lfp-portable-power-station-600w-288wh"}
 {"id": "pecron-e500lfp", "at": "2026-12-04", "store": "maker", "usd": 269, "listUsd": 329, "available": false, "src": "https://www.pecron.com/products/pecron-e500lfp-portable-power-station-600w-576wh"}
 {"id": "pecron-e1000lfp", "at": "2026-12-04", "store": "maker", "usd": 399, "listUsd": 799, "available": false, "src": "https://www.pecron.com/products/pecron-e1000lfp-portable-power-station-2000w-1024wh"}

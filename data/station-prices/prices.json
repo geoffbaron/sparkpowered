@@ -307,6 +307,20 @@
    "note": "not read: Amazon prices need the Product Advertising API or a person"
   }
  },
+ "bluetti-ac180p": {
+  "makerUsd": {
+   "v": 649.0,
+   "src": "https://www.bluettipower.com/products/ac180p",
+   "variant": "AC180P | 1800W,1440Wh,Power Station",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
  "bluetti-ac200l": {
   "makerUsd": {
    "v": 899.0,
@@ -330,6 +344,62 @@
    "at": "2026-12-04"
   },
   "makerListUsd": 1699.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-ac200p-l": {
+  "makerUsd": {
+   "v": 1399.0,
+   "src": "https://www.bluettipower.com/products/ac200p-l",
+   "variant": "AC200P L | 2,400W,2,304Wh,Power Station",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-ac50b": {
+  "makerUsd": {
+   "v": 399.0,
+   "src": "https://www.bluettipower.com/products/ac50b",
+   "variant": "AC50B | 700W, 448Wh Power Station",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-ac50p": {
+  "makerUsd": {
+   "v": 339.0,
+   "src": "https://www.bluettipower.com/products/bluetti-ac50p-portable-power-station",
+   "variant": "AC50P | 700W, 504Wh Power Station",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-ac70": {
+  "makerUsd": {
+   "v": 359.0,
+   "src": "https://www.bluettipower.com/products/ac70",
+   "variant": "AC70 | 768Wh Portable Power",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
   "amazonUsd": {
    "v": null,
    "note": "not read: Amazon prices need the Product Advertising API or a person"
@@ -377,6 +447,20 @@
    "note": "not read: Amazon prices need the Product Advertising API or a person"
   }
  },
+ "bluetti-b210": {
+  "makerUsd": {
+   "v": 1499.0,
+   "src": "https://www.bluettipower.com/products/b210",
+   "variant": "Default Title",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
  "bluetti-b230": {
   "makerUsd": {
    "v": 999.0,
@@ -400,6 +484,20 @@
    "at": "2026-12-04"
   },
   "makerListUsd": 1699.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-b500": {
+  "makerUsd": {
+   "v": 3999.0,
+   "src": "https://www.bluettipower.com/products/b500-expansion-battery",
+   "variant": "B500 | 4,960Wh Home Energy Expansion Battery,Works with EP900 or EP800",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
   "amazonUsd": {
    "v": null,
    "note": "not read: Amazon prices need the Product Advertising API or a person"
@@ -545,6 +643,20 @@
    "note": "not read: Amazon prices need the Product Advertising API or a person"
   }
  },
+ "bluetti-handsfree-2": {
+  "makerUsd": {
+   "v": 399.0,
+   "src": "https://www.bluettipower.com/products/bluetti-handsfree-2-backpack-powerstation",
+   "variant": "Handsfree 2 |  60L Storage, 700W, 512Wh",
+   "available": false,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
  "bluetti-pioneer-na": {
   "makerUsd": {
    "v": 899.0,
@@ -579,6 +691,20 @@
    "src": "https://www.bluettipower.com/products/bluetti-premium-200-v2-portable-power-station",
    "variant": "Premium 200 V2| 2,700W 2,073.6Wh",
    "available": true,
+   "at": "2026-12-04"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "bluetti-ps72": {
+  "makerUsd": {
+   "v": 329.0,
+   "src": "https://www.bluettipower.com/products/bluetti-ps72-portable-power-station-700w-716wh",
+   "variant": "PS72 | 700W,718Wh Power Station",
+   "available": false,
    "at": "2026-12-04"
   },
   "makerListUsd": null,
@@ -867,6 +993,34 @@
    "note": "not read: Amazon prices need the Product Advertising API or a person"
   }
  },
+ "ecoflow-river-2-240": {
+  "makerUsd": {
+   "v": 219.0,
+   "src": "https://us.ecoflow.com/products/river-2-240-portable-power-station",
+   "variant": null,
+   "available": false,
+   "at": "2026-12-08"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-river-2-max-500": {
+  "makerUsd": {
+   "v": 319.0,
+   "src": "https://us.ecoflow.com/products/river-2-max-500-portable-power-station",
+   "variant": null,
+   "available": false,
+   "at": "2026-12-08"
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
  "ecoflow-river-2-pro": {
   "makerUsd": {
    "v": 369.0,
@@ -895,6 +1049,26 @@
    "note": "not read: Amazon prices need the Product Advertising API or a person"
   }
  },
+ "ecoflow-river-3-plus-extra-battery-300": {
+  "makerUsd": {
+   "v": null
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-river-3-plus-extra-battery-600": {
+  "makerUsd": {
+   "v": null
+  },
+  "makerListUsd": null,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
  "ecoflow-river-520-gen4": {
   "makerUsd": {
    "v": 309.0,
@@ -904,6 +1078,48 @@
    "at": "2026-12-04"
   },
   "makerListUsd": 569.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-titan-5000": {
+  "makerUsd": {
+   "v": 3199.0,
+   "src": "https://us.ecoflow.com/products/ecoflow-titan-5000",
+   "variant": "Basic TITAN 5000",
+   "available": true,
+   "at": "2026-12-08"
+  },
+  "makerListUsd": 4099.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-titan-5000-classic": {
+  "makerUsd": {
+   "v": 2399.0,
+   "src": "https://us.ecoflow.com/products/ecoflow-titan-5000-classic",
+   "variant": "Basic TITAN 5000 Classic",
+   "available": true,
+   "at": "2026-12-08"
+  },
+  "makerListUsd": 3299.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "ecoflow-titan-5000-plus": {
+  "makerUsd": {
+   "v": 3699.0,
+   "src": "https://us.ecoflow.com/products/ecoflow-titan-5000-plus",
+   "variant": "Basic TITAN 5000 Plus",
+   "available": true,
+   "at": "2026-12-08"
+  },
+  "makerListUsd": 4999.0,
   "amazonUsd": {
    "v": null,
    "note": "not read: Amazon prices need the Product Advertising API or a person"
@@ -1562,6 +1778,34 @@
    "at": "2026-12-04"
   },
   "makerListUsd": 1599,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "oupes-ups-1200": {
+  "makerUsd": {
+   "v": 499,
+   "src": "https://www.oupes.com/products/oupes-ups-1200-ups-battery-368wh-1200w",
+   "variant": "UPS 1200 (Unit Only)",
+   "available": true,
+   "at": "2026-12-08"
+  },
+  "makerListUsd": 549,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "oupes-ups-1800": {
+  "makerUsd": {
+   "v": 749,
+   "src": "https://www.oupes.com/products/oupes-ups-1800-ups-battery-552wh-1800w",
+   "variant": "UPS 1800 (Unit Only)",
+   "available": true,
+   "at": "2026-12-08"
+  },
+  "makerListUsd": 799,
   "amazonUsd": {
    "v": null,
    "note": "not read: Amazon prices need the Product Advertising API or a person"

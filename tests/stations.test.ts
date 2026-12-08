@@ -7,7 +7,7 @@ import { CORE_KEYS, SPEC_KEYS, STATIONS, runtimeStation } from "../src/data/stat
 const ids = new Set(STATIONS.map((s) => s.id));
 
 test("station records are well formed", () => {
-  assert.ok(STATIONS.length >= 100, `only ${STATIONS.length} models`);
+  assert.ok(STATIONS.length >= 150, `only ${STATIONS.length} models`);
   assert.equal(ids.size, STATIONS.length, "duplicate ids");
   for (const s of STATIONS) {
     assert.match(s.id, /^[a-z0-9-]+$/, s.id);
@@ -47,11 +47,11 @@ test("specs pass basic sanity checks", () => {
 test("most stations have the numbers a runtime needs", () => {
   const units = STATIONS.filter((s) => s.kind !== "expansion-battery");
   const withCap = units.filter((s) => runtimeStation(s));
-  assert.ok(withCap.length / units.length >= 0.9, `${withCap.length}/${units.length} have capacity`);
+  assert.ok(withCap.length / units.length >= 0.98, `${withCap.length}/${units.length} have capacity`);
   // DC-only units (no inverter) have no AC rating to find.
   const ac = units.filter((s) => !/\bDC\b|\b\d+D\b/.test(s.model));
   const withAc = ac.filter((s) => s.specs.acContinuousW?.v != null);
-  assert.ok(withAc.length / ac.length >= 0.85, `${withAc.length}/${ac.length} AC units have continuous output`);
+  assert.ok(withAc.length / ac.length >= 0.9, `${withAc.length}/${ac.length} AC units have continuous output`);
   assert.ok(CORE_KEYS.every((k) => SPEC_KEYS.includes(k)));
 });
 

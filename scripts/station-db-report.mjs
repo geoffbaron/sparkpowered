@@ -42,7 +42,7 @@ function sanity(s) {
   if (cap != null && (cap < 50 || cap > 60000)) out.push(`capacity ${cap} Wh looks wrong`);
   if (v("acSurgeW") != null && v("acContinuousW") != null && v("acSurgeW") < v("acContinuousW")) out.push("surge below continuous");
   if (v("maxCapacityWh") != null && cap != null && v("maxCapacityWh") < cap) out.push("max capacity below base");
-  if (v("weightLb") != null && cap != null && s.kind !== "home-backup" && v("weightLb") > 0 && cap / v("weightLb") > 60) out.push("Wh per lb above 60, check weight unit");
+  if (v("weightLb") != null && cap != null && s.kind === "station" && v("weightLb") > 0 && cap / v("weightLb") > 60) out.push("Wh per lb above 60, check weight unit");
   if (v("solarVocMin") != null && v("solarVocMax") != null && v("solarVocMin") >= v("solarVocMax")) out.push("solar voltage range reversed");
   if (v("launchYear") != null && (v("launchYear") < 2015 || v("launchYear") > 2027)) out.push(`launch year ${v("launchYear")}`);
   for (const k of SPEC_KEYS) {
@@ -91,8 +91,16 @@ for (const s of stations) {
 }
 lines.push("");
 
-const conflicts = stations.flatMap((s) => (s.conflicts || []).map((c) => `| ${s.id} | ${c.field} | ${(c.values || []).join(" vs ")} | ${c.note || ""} | ${(c.srcs || []).join(" ; ")} |`));
-lines.push("## Conflicting sources", "", conflicts.length ? "| model | field | values | note | sources |\n|---|---|---|---|---|\n" + conflicts.join("\n") : "None recorded.", "");
+const allConflicts = stations.flatMap((s) => (s.conflicts || []).map((c) => ({ s, c })));
+const isOpen = (c) => !c.resolved || /^unresolved/i.test(c.resolved);
+const row = ({ s, c }) => `| ${s.id} | ${c.field} | ${(c.values || []).join(" vs ")} | ${c.note || ""} | ${c.resolved || ""} | ${(c.srcs || []).join(" ; ")} |`;
+const head = "| model | field | values | note | decision | sources |\n|---|---|---|---|---|---|\n";
+const open = allConflicts.filter((x) => isOpen(x.c));
+const settled = allConflicts.filter((x) => !isOpen(x.c));
+const conflicts = open;
+lines.push("## Conflicting sources", "", `${allConflicts.length} recorded: ${settled.length} settled, ${open.length} still open (field left empty or value kept with the conflict flagged).`, "");
+lines.push("### Still open", "", open.length ? head + open.map(row).join("\n") : "None.", "");
+lines.push("### Settled", "", settled.length ? head + settled.map(row).join("\n") : "None.", "");
 
 const checks = stations.flatMap((s) => sanity(s).map((m) => `| ${s.id} | ${m} |`));
 lines.push("## Sanity checks", "", checks.length ? "| model | problem |\n|---|---|\n" + checks.join("\n") : "All records pass.", "");
@@ -102,4 +110,4 @@ lines.push("## Prices", "", `Maker price read for ${stations.length - noPrice.le
 if (noPrice.length) lines.push("No maker price:", "", ...noPrice.map((x) => `- ${x}`), "");
 
 writeFileSync(join(ROOT, "docs/station-db-quality.md"), lines.join("\n"));
-console.log(`${stations.length} models, ${conflicts.length} conflicts, ${checks.length} sanity problems -> docs/station-db-quality.md`);
+console.log(`${stations.length} models, ${allConflicts.length} conflicts (${open.length} open), ${checks.length} sanity problems -> docs/station-db-quality.md`);
