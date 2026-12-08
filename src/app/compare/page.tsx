@@ -5,6 +5,11 @@ import { Breadcrumbs, PageIntro, RelatedLinks } from "@/components/content";
 import { COMPARISONS } from "@/data/comparisons";
 import { liveHomeBackupPages } from "@/data/home-backup";
 import { JsonLd, pageMetadata, url } from "@/lib/seo";
+import { PAIRS, pageStation, specNum, stationName } from "@/lib/stations";
+
+const SIZE_BANDS: [string, number, number][] = [
+  ["Under 700 Wh", 0, 700], ["700 Wh to 1.5 kWh", 700, 1500], ["1.5 to 2.5 kWh", 1500, 2500], ["2.5 to 4 kWh", 2500, 4000], ["4 kWh and up", 4000, 1e9],
+];
 
 const PATH = "/compare";
 const TITLE = "Home Backup Power Station Comparisons";
@@ -51,6 +56,24 @@ export default function CompareIndex() {
           </li>
         ))}
       </ul>
+      <h2 className="text-2xl font-bold mt-12 mb-2">Every same-size match-up in the database</h2>
+      <p className="text-sm text-muted mb-4">
+        {PAIRS.length} pairs, each within 25% of the other&apos;s capacity and 30% of its price at the makers&apos; US stores, with at least three specs that differ by 10% or more.
+      </p>
+      {SIZE_BANDS.map(([label, lo, hi]) => {
+        const inBand = PAIRS.filter((p) => { const c = specNum(pageStation(p.a)!, "capacityWh")!; return c >= lo && c < hi; });
+        if (!inBand.length) return null;
+        return (
+          <section key={label} className="mt-6">
+            <h3 className="font-semibold mb-2">{label}</h3>
+            <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-1 text-sm">
+              {inBand.map((p) => (
+                <li key={p.slug}><Link href={`/compare/${p.slug}`} className="underline underline-offset-2 hover:text-spark-orange">{stationName(pageStation(p.a)!)} vs {stationName(pageStation(p.b)!)}</Link></li>
+              ))}
+            </ul>
+          </section>
+        );
+      })}
       <RelatedLinks
         links={[
           { href: "/home-battery-backup", label: "Home battery backup", desc: "Whole-home vs portable, real costs" },

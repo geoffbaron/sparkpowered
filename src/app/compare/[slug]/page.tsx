@@ -10,9 +10,12 @@ import type { Product } from "@/data/products";
 import { formatDate } from "@/lib/energy";
 import { fullName, kwh, productById, watts } from "@/lib/products";
 import { JsonLd, pageMetadata, url, pageUpdated } from "@/lib/seo";
+import { PAIRS, pageStation, pairBySlug } from "@/lib/stations";
+import { StationCompare, pairTitle } from "@/components/station-compare";
 
 export function generateStaticParams() {
-  return COMPARISONS.map((c) => ({ slug: c.slug }));
+  const curated = new Set(COMPARISONS.map((c) => c.slug));
+  return [...COMPARISONS.map((c) => ({ slug: c.slug })), ...PAIRS.filter((p) => !curated.has(p.slug)).map((p) => ({ slug: p.slug }))];
 }
 
 type Props = { params: Promise<{ slug: string }> };
@@ -20,7 +23,12 @@ type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const c = comparisonBySlug(slug);
-  if (!c) return {};
+  if (!c) {
+    const p = pairBySlug(slug);
+    if (!p) return {};
+    const a = pageStation(p.a)!, b = pageStation(p.b)!;
+    return pageMetadata({ title: pairTitle(a, b), description: `${pairTitle(a, b)}: capacity, output, surge, solar, charge time, weight and warranty side by side from both makers' US specs, with estimated outage run times.`, path: `/compare/${p.slug}`, type: "article" });
+  }
   return pageMetadata({ title: c.title, description: c.description, path: `/compare/${c.slug}`, type: "article" });
 }
 
@@ -107,7 +115,11 @@ function PairTable({ a, b, label }: { a: Product; b: Product; label?: string }) 
 export default async function ComparisonPage({ params }: Props) {
   const { slug } = await params;
   const c = comparisonBySlug(slug);
-  if (!c) notFound();
+  if (!c) {
+    const p = pairBySlug(slug);
+    if (!p) notFound();
+    return <StationCompare pair={p} />;
+  }
   const path = `/compare/${c.slug}`;
   const pairs = c.pairs.map(([x, y]) => [productById(x), productById(y)] as const);
   const all = pairs.flat();

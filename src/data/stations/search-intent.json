@@ -1,0 +1,238 @@
+{
+ "checked": "2026-12-08",
+ "source": "Google autocomplete suggestions, US English (suggestqueries.google.com), for '<model>', '<model> run', 'can <model> run', '<model> vs', '<model> alternative'",
+ "models": {
+  "anker-solix-c300": {
+   "alternatives": [
+    "anker solix c300 ac alternative"
+   ]
+  },
+  "anker-solix-c300-dc": {
+   "alternatives": [
+    "anker solix c300 dc alternatives"
+   ]
+  },
+  "anker-solix-c1000-gen2": {
+   "run": [
+    {
+     "device": "fridge",
+     "query": "anker solix c1000 gen 2 run a fridge"
+    }
+   ]
+  },
+  "anker-solix-s2000": {
+   "run": [
+    {
+     "device": "fridge",
+     "query": "anker solix s2000 run a fridge"
+    }
+   ],
+   "alternatives": [
+    "anker solix s2000 alternatives"
+   ]
+  },
+  "anker-solix-c2000-gen2": {
+   "alternatives": [
+    "anker solix c2000 gen 2 alternatives"
+   ]
+  },
+  "bluetti-elite-30-v2": {
+   "alternatives": [
+    "bluetti elite 30 v2 alternatives"
+   ]
+  },
+  "bluetti-ac70": {
+   "run": [
+    {
+     "device": "fridge",
+     "query": "can a bluetti ac70 run a refrigerator"
+    }
+   ]
+  },
+  "bluetti-elite-100-v2": {
+   "run": [
+    {
+     "device": "fridge",
+     "query": "bluetti elite 100 v2 run a refrigerator"
+    },
+    {
+     "device": "fridge",
+     "query": "how long will a bluetti elite 100 v2 run a refrigerator"
+    }
+   ]
+  },
+  "bluetti-ac180": {
+   "run": [
+    {
+     "device": "fridge",
+     "query": "bluetti ac180 run a fridge"
+    },
+    {
+     "device": "window-ac",
+     "query": "bluetti ac180 run air conditioner"
+    },
+    {
+     "device": "fridge",
+     "query": "can bluetti ac180 run a refrigerator"
+    },
+    {
+     "device": "fridge",
+     "query": "bluetti ac180 fridge run time"
+    },
+    {
+     "device": "microwave",
+     "query": "will a bluetti ac180 run a microwave"
+    },
+    {
+     "device": "space-heater",
+     "query": "can a bluetti ac180 run a diesel heater"
+    },
+    {
+     "device": "fridge",
+     "query": "how long can bluetti ac180 run a refrigerator"
+    }
+   ]
+  },
+  "bluetti-elite-200-v2": {
+   "run": [
+    {
+     "device": "fridge",
+     "query": "how long will a bluetti elite 200 v2 run a refrigerator"
+    }
+   ]
+  },
+  "bluetti-elite-300": {
+   "run": [
+    {
+     "device": "fridge",
+     "query": "how long will a bluetti elite 300 run a refrigerator"
+    }
+   ]
+  },
+  "bluetti-apex-300": {
+   "run": [
+    {
+     "device": "fridge",
+     "query": "how long will a bluetti apex 300 run a refrigerator"
+    }
+   ],
+   "alternatives": [
+    "bluetti apex 300 alternatives"
+   ]
+  },
+  "ecoflow-river-2-pro": {
+   "run": [
+    {
+     "device": "fridge",
+     "query": "ecoflow river 2 pro run a fridge"
+    },
+    {
+     "device": "fridge",
+     "query": "how long will ecoflow river 2 pro run a fridge"
+    }
+   ],
+   "alternatives": [
+    "ecoflow river 2 pro alternatives"
+   ]
+  },
+  "ecoflow-delta-3": {
+   "run": [
+    {
+     "device": "microwave",
+     "query": "ecoflow delta 3 run a microwave"
+    },
+    {
+     "device": "window-ac",
+     "query": "can ecoflow delta 3 run an air conditioner"
+    },
+    {
+     "device": "fridge",
+     "query": "can ecoflow delta 3 run a refrigerator"
+    },
+    {
+     "device": "fridge",
+     "query": "ecoflow delta 3 fridge run time"
+    },
+    {
+     "device": "sump-half",
+     "query": "will ecoflow delta 3 run a sump pump"
+    },
+    {
+     "device": "fridge",
+     "query": "how long can ecoflow delta 3 run a refrigerator"
+    }
+   ]
+  },
+  "ecoflow-delta-3-classic": {
+   "run": [
+    {
+     "device": "fridge",
+     "query": "ecoflow delta 3 classic run a refrigerator"
+    },
+    {
+     "device": "fridge",
+     "query": "can ecoflow delta 3 classic run a refrigerator"
+    },
+    {
+     "device": "fridge",
+     "query": "how long will ecoflow delta 3 classic run a refrigerator"
+    }
+   ]
+  },
+  "ecoflow-delta-3-plus": {
+   "run": [
+    {
+     "device": "fridge",
+     "query": "how long will ecoflow delta 3 plus run a refrigerator"
+    },
+    {
+     "device": "fridge",
+     "query": "how long can ecoflow delta 3 plus run a refrigerator"
+    }
+   ],
+   "alternatives": [
+    "ecoflow delta 3 plus alternatives"
+   ]
+  },
+  "ecoflow-delta-2-max": {
+   "run": [
+    {
+     "device": "fridge",
+     "query": "ecoflow delta 2 max run a refrigerator"
+    },
+    {
+     "device": "fridge",
+     "query": "how long will ecoflow delta 2 max run a refrigerator"
+    },
+    {
+     "device": "fridge",
+     "query": "how long can ecoflow delta 2 max run a refrigerator"
+    }
+   ],
+   "alternatives": [
+    "ecoflow delta 2 max alternatives"
+   ]
+  },
+  "ecoflow-delta-3-max": {
+   "run": [
+    {
+     "device": "fridge",
+     "query": "how long will ecoflow delta 3 max run a refrigerator"
+    }
+   ]
+  },
+  "ecoflow-delta-pro-3": {
+   "run": [
+    {
+     "device": "fridge",
+     "query": "how long will ecoflow delta pro 3 run a refrigerator"
+    }
+   ]
+  },
+  "ecoflow-delta-pro-ultra": {
+   "alternatives": [
+    "ecoflow delta pro ultra alternatives"
+   ]
+  }
+ }
+}

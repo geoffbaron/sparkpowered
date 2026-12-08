@@ -183,11 +183,12 @@
  },
  "anker-solix-c1000-gen2": {
   "makerUsd": {
-   "v": null,
+   "v": 699.99,
    "src": "https://www.ankersolix.com/products/c1000-gen2",
    "variant": null,
    "available": null,
-   "at": "2026-12-04"
+   "at": "2026-12-08",
+   "note": "first Offer price in the page JSON-LD, read in Chrome; base unit assumed"
   },
   "makerListUsd": null,
   "amazonUsd": {
@@ -198,10 +199,11 @@
  "anker-solix-c2000-gen2": {
   "makerUsd": {
    "v": 1199.99,
-   "src": "https://www.ankersolix.com/collections/all-products",
-   "variant": "default",
-   "available": true,
-   "at": "2026-12-04"
+   "src": "https://www.ankersolix.com/products/c2000-gen2",
+   "variant": null,
+   "available": null,
+   "at": "2026-12-08",
+   "note": "first Offer price in the page JSON-LD, read in Chrome; base unit assumed"
   },
   "makerListUsd": null,
   "amazonUsd": {
@@ -211,11 +213,12 @@
  },
  "anker-solix-c300": {
   "makerUsd": {
-   "v": null,
+   "v": 429.99,
    "src": "https://www.ankersolix.com/products/c300",
    "variant": null,
-   "available": false,
-   "at": "2026-12-04"
+   "available": null,
+   "at": "2026-12-08",
+   "note": "first Offer price in the page JSON-LD, read in Chrome; base unit assumed"
   },
   "makerListUsd": null,
   "amazonUsd": {
@@ -225,11 +228,12 @@
  },
  "anker-solix-c300-dc": {
   "makerUsd": {
-   "v": null,
+   "v": 349.99,
    "src": "https://www.ankersolix.com/products/c300-dc",
    "variant": null,
-   "available": false,
-   "at": "2026-12-04"
+   "available": null,
+   "at": "2026-12-08",
+   "note": "first Offer price in the page JSON-LD, read in Chrome; base unit assumed"
   },
   "makerListUsd": null,
   "amazonUsd": {
@@ -239,11 +243,12 @@
  },
  "anker-solix-f3000": {
   "makerUsd": {
-   "v": null,
+   "v": 1899.99,
    "src": "https://www.ankersolix.com/products/f3000",
    "variant": null,
-   "available": false,
-   "at": "2026-12-04"
+   "available": null,
+   "at": "2026-12-08",
+   "note": "first Offer price in the page JSON-LD, read in Chrome; base unit assumed"
   },
   "makerListUsd": null,
   "amazonUsd": {
@@ -253,11 +258,12 @@
  },
  "anker-solix-f3800-plus": {
   "makerUsd": {
-   "v": null,
+   "v": 2999.99,
    "src": "https://www.ankersolix.com/products/f3800-plus",
    "variant": null,
-   "available": false,
-   "at": "2026-12-04"
+   "available": null,
+   "at": "2026-12-08",
+   "note": "first Offer price in the page JSON-LD, read in Chrome; base unit assumed"
   },
   "makerListUsd": null,
   "amazonUsd": {
@@ -269,9 +275,10 @@
   "makerUsd": {
    "v": 999.99,
    "src": "https://www.ankersolix.com/products/s2000-portable-power-station",
-   "variant": "default",
-   "available": true,
-   "at": "2026-12-04"
+   "variant": null,
+   "available": null,
+   "at": "2026-12-08",
+   "note": "first Offer price in the page JSON-LD, read in Chrome; base unit assumed"
   },
   "makerListUsd": null,
   "amazonUsd": {
@@ -283,9 +290,10 @@
   "makerUsd": {
    "v": 3599.99,
    "src": "https://www.ankersolix.com/products/s5000-portable-power-station",
-   "variant": "default",
-   "available": false,
-   "at": "2026-12-04"
+   "variant": null,
+   "available": null,
+   "at": "2026-12-08",
+   "note": "first Offer price in the page JSON-LD, read in Chrome; base unit assumed"
   },
   "makerListUsd": null,
   "amazonUsd": {

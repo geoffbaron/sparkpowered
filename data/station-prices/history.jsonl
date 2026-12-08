@@ -7,9 +7,14 @@
 {"id": "allpowers-p1800", "at": "2026-12-08", "store": "maker", "usd": 439.0, "listUsd": 1059.98, "available": true, "src": "https://iallpowers.com/products/allpowers-p1800-portable-power-station-1024wh-1800w"}
 {"id": "allpowers-s700", "at": "2026-12-08", "store": "maker", "usd": 179.0, "listUsd": 429.0, "available": false, "src": "https://iallpowers.com/products/700w-portable-power-station"}
 {"id": "allpowers-r600", "at": "2026-12-08", "store": "maker", "usd": 219.0, "listUsd": 269.0, "available": false, "src": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery"}
-{"id": "anker-solix-c2000-gen2", "at": "2026-12-04", "store": "maker", "usd": 1199.99, "listUsd": null, "available": true, "src": "https://www.ankersolix.com/collections/all-products"}
-{"id": "anker-solix-s2000", "at": "2026-12-04", "store": "maker", "usd": 999.99, "listUsd": null, "available": true, "src": "https://www.ankersolix.com/products/s2000-portable-power-station"}
-{"id": "anker-solix-s5000", "at": "2026-12-04", "store": "maker", "usd": 3599.99, "listUsd": null, "available": false, "src": "https://www.ankersolix.com/products/s5000-portable-power-station"}
+{"id": "anker-solix-c300", "at": "2026-12-08", "store": "maker", "usd": 429.99, "listUsd": null, "available": null, "src": "https://www.ankersolix.com/products/c300"}
+{"id": "anker-solix-c300-dc", "at": "2026-12-08", "store": "maker", "usd": 349.99, "listUsd": null, "available": null, "src": "https://www.ankersolix.com/products/c300-dc"}
+{"id": "anker-solix-c1000-gen2", "at": "2026-12-08", "store": "maker", "usd": 699.99, "listUsd": null, "available": null, "src": "https://www.ankersolix.com/products/c1000-gen2"}
+{"id": "anker-solix-c2000-gen2", "at": "2026-12-08", "store": "maker", "usd": 1199.99, "listUsd": null, "available": null, "src": "https://www.ankersolix.com/products/c2000-gen2"}
+{"id": "anker-solix-f3000", "at": "2026-12-08", "store": "maker", "usd": 1899.99, "listUsd": null, "available": null, "src": "https://www.ankersolix.com/products/f3000"}
+{"id": "anker-solix-f3800-plus", "at": "2026-12-08", "store": "maker", "usd": 2999.99, "listUsd": null, "available": null, "src": "https://www.ankersolix.com/products/f3800-plus"}
+{"id": "anker-solix-s2000", "at": "2026-12-08", "store": "maker", "usd": 999.99, "listUsd": null, "available": null, "src": "https://www.ankersolix.com/products/s2000-portable-power-station"}
+{"id": "anker-solix-s5000", "at": "2026-12-08", "store": "maker", "usd": 3599.99, "listUsd": null, "available": null, "src": "https://www.ankersolix.com/products/s5000-portable-power-station"}
 {"id": "bluetti-elite-10-mini", "at": "2026-12-04", "store": "maker", "usd": 129.99, "listUsd": null, "available": true, "src": "https://www.bluettipower.com/products/elite-10-mini-portable-power-station"}
 {"id": "bluetti-elite-30-mini", "at": "2026-12-04", "store": "maker", "usd": 249.99, "listUsd": null, "available": true, "src": "https://www.bluettipower.com/products/elite-30-mini-portable-power-station"}
 {"id": "bluetti-elite-30-v2", "at": "2026-12-04", "store": "maker", "usd": 299.99, "listUsd": null, "available": true, "src": "https://www.bluettipower.com/products/elite-30-v2-portable-power-station"}

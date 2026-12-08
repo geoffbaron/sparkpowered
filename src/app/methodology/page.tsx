@@ -148,6 +148,34 @@ export default function MethodologyPage() {
         </ul>
       </Section>
 
+      <Section title="The power station database" id="power-station-database">
+        <ul className="list-disc pl-5 space-y-2 text-stone-700 leading-relaxed">
+          <li>
+            <strong>Specs.</strong> The <Link href="/power-stations" className="underline">power station pages</Link> come from one database of models from 14 brands.
+            Every figure is read from the maker&apos;s US product page, spec table or user manual, with the link, the manual page number and the date it was read.
+            Where the maker publishes nothing we say so; we never fill a gap from a reviewer, a retailer or a guess. Where a maker&apos;s own pages disagree we keep
+            the more specific source (the manual over a marketing headline), or leave the field empty and say why, on the model&apos;s page.
+          </li>
+          <li>
+            <strong>Run times</strong> are estimates: rated capacity x 0.85, divided by the device&apos;s watts. The 0.85 allows for inverter and conversion losses on the
+            AC outlets. Fridges, freezers and TVs use their yearly energy from the EIA household survey spread over 8,760 hours. Other devices use the figure named
+            on each row (EWEB&apos;s generator-sizing sheet, ResMed, Starlink, ENERGY STAR and makers&apos; manuals).
+          </li>
+          <li>
+            <strong>Start-up check.</strong> Everything running at once must fit under the continuous AC rating, and that plus the biggest motor&apos;s extra starting watts
+            must fit under the stated surge. A &quot;boost&quot; or &quot;power lifting&quot; mode is for heating loads only and never counts. If the maker states no surge, we say the start is not confirmed.
+          </li>
+          <li>
+            <strong>Comparisons</strong> pair only models of the same size (within 25% capacity) and price band (within 30% at the makers&apos; US stores), and only where at
+            least three specs differ by 10% or more. <strong>Best lists</strong> are ranked by the one method written on each list. <strong>&quot;Will it run&quot;</strong> and
+            <strong> alternatives</strong> pages exist only where Google&apos;s search suggestions show people asking for them; each page names the searches.
+          </li>
+          <li>
+            <strong>Prices.</strong> We read makers&apos; prices to group models into price bands, but we don&apos;t show them; they change too often. I haven&apos;t tested these units myself.
+          </li>
+        </ul>
+      </Section>
+
       <Section title="The Go Electric planner">
         <div className="text-stone-700 leading-relaxed space-y-3 max-w-3xl">
           <p>

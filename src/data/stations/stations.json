@@ -1990,12 +1990,6 @@
     "pg": null,
     "at": "2026-12-04"
    },
-   "acOutlets": {
-    "v": 3,
-    "src": "https://www.ankersolix.com/products/c1000-gen2",
-    "pg": null,
-    "at": "2026-12-04"
-   },
    "usbCPorts": {
     "v": 2,
     "src": "https://www.ankersolix.com/products/c1000-gen2",
@@ -2114,7 +2108,7 @@
      "https://www.ankersolix.com/products/c1000-gen2"
     ],
     "note": "Dec 8 re-read of page spec JSON vs older copy",
-    "resolved": "unresolved: page spec row says 5x AC outlets; earlier stored value 3; left stored value unchanged"
+    "resolved": "unresolved: the US page states no outlet count in text (the '3' beside 'AC Output Ports' is a diagram label number, checked in Chrome 2026-12-08); left out"
    }
   ],
   "notes": [
@@ -2306,13 +2300,6 @@
     "pg": null,
     "at": "2026-12-04"
    },
-   "acOutlets": {
-    "v": 2,
-    "src": "https://www.ankersolix.com/products/c2000-gen2",
-    "pg": null,
-    "at": "2026-12-04",
-    "note": "NEMA 5-20R and TT-30R"
-   },
    "tt30": {
     "v": 1,
     "src": "https://www.ankersolix.com/products/c2000-gen2",
@@ -2439,7 +2426,19 @@
     "at": "2026-12-04"
    }
   },
-  "conflicts": [],
+  "conflicts": [
+   {
+    "field": "acOutlets",
+    "values": [
+     2
+    ],
+    "srcs": [
+     "https://www.ankersolix.com/products/c2000-gen2"
+    ],
+    "note": "stored count 2 was the number of outlet types (NEMA 5-20R and TT-30R), not outlets",
+    "resolved": "unresolved: removed on 2026-12-08 review; outlet count to re-read"
+   }
+  ],
   "notes": [
    "Warranty term not stated on page (Hassle-Free Warranty)",
    "Wirelesss charging not listed"
