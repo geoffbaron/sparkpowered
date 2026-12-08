@@ -1,4 +1,130 @@
 {
+ "allpowers-p1800": {
+  "makerUsd": {
+   "v": 439.0,
+   "src": "https://iallpowers.com/products/allpowers-p1800-portable-power-station-1024wh-1800w",
+   "variant": "Default Title",
+   "available": true,
+   "at": "2026-12-08"
+  },
+  "makerListUsd": 1059.98,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "allpowers-r1500": {
+  "makerUsd": {
+   "v": 539.0,
+   "src": "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery",
+   "variant": "R1500",
+   "available": false,
+   "at": "2026-12-08"
+  },
+  "makerListUsd": 899.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "allpowers-r1500-lite": {
+  "makerUsd": {
+   "v": 389.0,
+   "src": "https://iallpowers.com/products/allpowers-r1500-lite-portable-power-station",
+   "variant": "Default Title",
+   "available": false,
+   "at": "2026-12-08"
+  },
+  "makerListUsd": 799.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "allpowers-r2500-v2": {
+  "makerUsd": {
+   "v": 649.0,
+   "src": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh",
+   "variant": "R2500 v2",
+   "available": true,
+   "at": "2026-12-08"
+  },
+  "makerListUsd": 1599.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "allpowers-r3500": {
+  "makerUsd": {
+   "v": 1199.0,
+   "src": "https://iallpowers.com/products/allpowers-r3500-portable-power-station-3200w-3168wh",
+   "variant": "Default Title",
+   "available": true,
+   "at": "2026-12-08"
+  },
+  "makerListUsd": 2099.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "allpowers-r4000": {
+  "makerUsd": {
+   "v": 1499.0,
+   "src": "https://iallpowers.com/products/allpowers-r4000-power-station",
+   "variant": "Default Title",
+   "available": false,
+   "at": "2026-12-08"
+  },
+  "makerListUsd": 3299.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "allpowers-r600": {
+  "makerUsd": {
+   "v": 219.0,
+   "src": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery",
+   "variant": "R600 Black",
+   "available": false,
+   "at": "2026-12-08"
+  },
+  "makerListUsd": 269.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "allpowers-s2000-pro": {
+  "makerUsd": {
+   "v": 664.05,
+   "src": "https://iallpowers.com/products/allpowers-2400w-portable-power-station",
+   "variant": "Default Title",
+   "available": true,
+   "at": "2026-12-08"
+  },
+  "makerListUsd": 1399.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "allpowers-s700": {
+  "makerUsd": {
+   "v": 179.0,
+   "src": "https://iallpowers.com/products/700w-portable-power-station",
+   "variant": "S700",
+   "available": false,
+   "at": "2026-12-08"
+  },
+  "makerListUsd": 429.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
  "anker-solix-bp2000-gen2": {
   "makerUsd": {
    "v": null,
@@ -979,6 +1105,76 @@
    "note": "not read: Amazon prices need the Product Advertising API or a person"
   }
  },
+ "growatt-helios-3600": {
+  "makerUsd": {
+   "v": 1599.0,
+   "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+   "variant": "HELIOS 3600",
+   "available": false,
+   "at": "2026-12-08"
+  },
+  "makerListUsd": 1599.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "growatt-helios-3600-extra-battery": {
+  "makerUsd": {
+   "v": 1589.0,
+   "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+   "variant": "HELIOS 3600 Extra Battery",
+   "available": false,
+   "at": "2026-12-08"
+  },
+  "makerListUsd": 1589.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "growatt-infinity-2000-extra-battery": {
+  "makerUsd": {
+   "v": 499.0,
+   "src": "https://growattportable.com/products/infinity-2000-extra-battery",
+   "variant": "Default Title",
+   "available": false,
+   "at": "2026-12-08"
+  },
+  "makerListUsd": 749.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "growatt-infinity-2000-pro": {
+  "makerUsd": {
+   "v": 799.0,
+   "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+   "variant": "INFINITY 2000 PRO",
+   "available": true,
+   "at": "2026-12-08"
+  },
+  "makerListUsd": 799.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "growatt-infinity-2000-pro-extra-battery": {
+  "makerUsd": {
+   "v": 749.0,
+   "src": "https://growattportable.com/products/infinity-2000-pro-extra-battery",
+   "variant": "Default Title",
+   "available": false,
+   "at": "2026-12-08"
+  },
+  "makerListUsd": 749.0,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
  "jackery-battery-pack-2000-plus-v2": {
   "makerUsd": {
    "v": 999,
@@ -1548,6 +1744,34 @@
    "at": "2026-12-04"
   },
   "makerListUsd": 1999,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "renogy-powermax-1280wh": {
+  "makerUsd": {
+   "v": 299.99,
+   "src": "https://www.renogy.com/products/2-in-1-smart-powermax-1280wh-dc-portable-power-station-12v-100ah-lifepo4-battery",
+   "variant": "\u3010Back Order 12/20\u3011(2026 New Launch) PowerMax + MaxHub",
+   "available": true,
+   "at": "2026-12-08"
+  },
+  "makerListUsd": 399.99,
+  "amazonUsd": {
+   "v": null,
+   "note": "not read: Amazon prices need the Product Advertising API or a person"
+  }
+ },
+ "renogy-powerstation-2000": {
+  "makerUsd": {
+   "v": 849.0,
+   "src": "https://www.renogy.com/products/power-station-2000",
+   "variant": "2048Wh",
+   "available": false,
+   "at": "2026-12-08"
+  },
+  "makerListUsd": 849.0,
   "amazonUsd": {
    "v": null,
    "note": "not read: Amazon prices need the Product Advertising API or a person"

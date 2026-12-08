@@ -46,8 +46,12 @@ test("specs pass basic sanity checks", () => {
 
 test("most stations have the numbers a runtime needs", () => {
   const units = STATIONS.filter((s) => s.kind !== "expansion-battery");
-  const ready = units.filter((s) => runtimeStation(s) && s.specs.acContinuousW?.v != null);
-  assert.ok(ready.length / units.length >= 0.85, `${ready.length}/${units.length} have capacity and AC output`);
+  const withCap = units.filter((s) => runtimeStation(s));
+  assert.ok(withCap.length / units.length >= 0.9, `${withCap.length}/${units.length} have capacity`);
+  // DC-only units (no inverter) have no AC rating to find.
+  const ac = units.filter((s) => !/\bDC\b|\b\d+D\b/.test(s.model));
+  const withAc = ac.filter((s) => s.specs.acContinuousW?.v != null);
+  assert.ok(withAc.length / ac.length >= 0.85, `${withAc.length}/${ac.length} AC units have continuous output`);
   assert.ok(CORE_KEYS.every((k) => SPEC_KEYS.includes(k)));
 });
 

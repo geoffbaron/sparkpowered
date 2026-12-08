@@ -1,3 +1,12 @@
+{"id": "allpowers-r1500", "at": "2026-12-08", "store": "maker", "usd": 539.0, "listUsd": 899.0, "available": false, "src": "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery"}
+{"id": "allpowers-r1500-lite", "at": "2026-12-08", "store": "maker", "usd": 389.0, "listUsd": 799.0, "available": false, "src": "https://iallpowers.com/products/allpowers-r1500-lite-portable-power-station"}
+{"id": "allpowers-r2500-v2", "at": "2026-12-08", "store": "maker", "usd": 649.0, "listUsd": 1599.0, "available": true, "src": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh"}
+{"id": "allpowers-r3500", "at": "2026-12-08", "store": "maker", "usd": 1199.0, "listUsd": 2099.0, "available": true, "src": "https://iallpowers.com/products/allpowers-r3500-portable-power-station-3200w-3168wh"}
+{"id": "allpowers-r4000", "at": "2026-12-08", "store": "maker", "usd": 1499.0, "listUsd": 3299.0, "available": false, "src": "https://iallpowers.com/products/allpowers-r4000-power-station"}
+{"id": "allpowers-s2000-pro", "at": "2026-12-08", "store": "maker", "usd": 664.05, "listUsd": 1399.0, "available": true, "src": "https://iallpowers.com/products/allpowers-2400w-portable-power-station"}
+{"id": "allpowers-p1800", "at": "2026-12-08", "store": "maker", "usd": 439.0, "listUsd": 1059.98, "available": true, "src": "https://iallpowers.com/products/allpowers-p1800-portable-power-station-1024wh-1800w"}
+{"id": "allpowers-s700", "at": "2026-12-08", "store": "maker", "usd": 179.0, "listUsd": 429.0, "available": false, "src": "https://iallpowers.com/products/700w-portable-power-station"}
+{"id": "allpowers-r600", "at": "2026-12-08", "store": "maker", "usd": 219.0, "listUsd": 269.0, "available": false, "src": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery"}
 {"id": "anker-solix-c2000-gen2", "at": "2026-12-04", "store": "maker", "usd": 1199.99, "listUsd": null, "available": true, "src": "https://www.ankersolix.com/collections/all-products"}
 {"id": "anker-solix-s2000", "at": "2026-12-04", "store": "maker", "usd": 999.99, "listUsd": null, "available": true, "src": "https://www.ankersolix.com/products/s2000-portable-power-station"}
 {"id": "anker-solix-s5000", "at": "2026-12-04", "store": "maker", "usd": 3599.99, "listUsd": null, "available": false, "src": "https://www.ankersolix.com/products/s5000-portable-power-station"}
@@ -58,6 +67,11 @@
 {"id": "goalzero-yeti-1500", "at": "2026-12-04", "store": "maker", "usd": 1499.95, "listUsd": 1499.95, "available": true, "src": "https://goalzero.com/products/yeti-1500-portable-power-station-lifepo4-battery"}
 {"id": "goalzero-yeti-pro-4000", "at": "2026-12-04", "store": "maker", "usd": 3999.95, "listUsd": 3999.95, "available": true, "src": "https://goalzero.com/products/yeti-pro-4000-power-station"}
 {"id": "goalzero-tank-pro-4000", "at": "2026-12-04", "store": "maker", "usd": 1999.95, "listUsd": 1999.95, "available": true, "src": "https://goalzero.com/products/tank-pro-4000-lifepo4-battery"}
+{"id": "growatt-infinity-2000-pro", "at": "2026-12-08", "store": "maker", "usd": 799.0, "listUsd": 799.0, "available": true, "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station"}
+{"id": "growatt-helios-3600", "at": "2026-12-08", "store": "maker", "usd": 1599.0, "listUsd": 1599.0, "available": false, "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station"}
+{"id": "growatt-helios-3600-extra-battery", "at": "2026-12-08", "store": "maker", "usd": 1589.0, "listUsd": 1589.0, "available": false, "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station"}
+{"id": "growatt-infinity-2000-extra-battery", "at": "2026-12-08", "store": "maker", "usd": 499.0, "listUsd": 749.0, "available": false, "src": "https://growattportable.com/products/infinity-2000-extra-battery"}
+{"id": "growatt-infinity-2000-pro-extra-battery", "at": "2026-12-08", "store": "maker", "usd": 749.0, "listUsd": 749.0, "available": false, "src": "https://growattportable.com/products/infinity-2000-pro-extra-battery"}
 {"id": "jackery-explorer-100d", "at": "2026-12-04", "store": "maker", "usd": 119, "listUsd": null, "available": false, "src": "https://www.jackery.com/products/jackery-explorer-100d-portable-power-station"}
 {"id": "jackery-explorer-100-plus", "at": "2026-12-04", "store": "maker", "usd": 149, "listUsd": null, "available": false, "src": "https://www.jackery.com/products/jackery-explorer-100-plus-portable-power-station"}
 {"id": "jackery-explorer-300d", "at": "2026-12-04", "store": "maker", "usd": 249, "listUsd": 249, "available": true, "src": "https://www.jackery.com/products/jackery-explorer-300d-portable-power-station"}
@@ -99,6 +113,8 @@
 {"id": "pecron-f5000lfp", "at": "2026-12-04", "store": "maker", "usd": 2399, "listUsd": 2999, "available": false, "src": "https://www.pecron.com/products/pecron-f5000lfp-portable-power-station"}
 {"id": "pecron-ep3800-48v", "at": "2026-12-04", "store": "maker", "usd": 799, "listUsd": 1499, "available": false, "src": "https://www.pecron.com/products/pecron-ep3800-48v-expansion-battery-3840wh-for-e1500lfp-e3600lfp-e1000lfp-e2400lfp-f3000lfp"}
 {"id": "pecron-fp5000-48v", "at": "2026-12-04", "store": "maker", "usd": 1299, "listUsd": 1999, "available": false, "src": "https://www.pecron.com/products/pecron-fp5000-48v-expansion-battery-3840wh-for-f5000lfp-pre-order"}
+{"id": "renogy-powerstation-2000", "at": "2026-12-08", "store": "maker", "usd": 849.0, "listUsd": 849.0, "available": false, "src": "https://www.renogy.com/products/power-station-2000"}
+{"id": "renogy-powermax-1280wh", "at": "2026-12-08", "store": "maker", "usd": 299.99, "listUsd": 399.99, "available": true, "src": "https://www.renogy.com/products/2-in-1-smart-powermax-1280wh-dc-portable-power-station-12v-100ah-lifepo4-battery"}
 {"id": "vtoman-jump-300", "at": "2026-12-04", "store": "maker", "usd": 169.99, "listUsd": 279.99, "available": true, "src": "https://www.vtoman.com/products/vtoman-jump-300-portable-power-station"}
 {"id": "vtoman-jump-600x", "at": "2026-12-04", "store": "maker", "usd": 239.99, "listUsd": 399, "available": true, "src": "https://www.vtoman.com/products/vtoman-jump-600x-v-beyond-portable-power-station"}
 {"id": "vtoman-jump-1800", "at": "2026-12-04", "store": "maker", "usd": 499, "listUsd": 1359, "available": true, "src": "https://www.vtoman.com/products/vtoman-jump-1800-portable-power-station"}

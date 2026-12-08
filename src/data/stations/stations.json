@@ -1,5 +1,1505 @@
 [
  {
+  "id": "allpowers-r600",
+  "brand": "allpowers",
+  "model": "R600",
+  "kind": "station",
+  "makerUrl": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery",
+  "manualUrl": null,
+  "shopify": {
+   "host": "iallpowers.com",
+   "handle": "allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery",
+   "variant": "R600 Black"
+  },
+  "page": null,
+  "amazonAsin": null,
+  "specs": {
+   "capacityWh": {
+    "v": 299,
+    "src": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "chemistry": {
+    "v": "LFP",
+    "src": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "cycles": {
+    "v": 3500,
+    "src": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: '3500+ Life Cycles to 80%'"
+   },
+   "cyclesToPct": {
+    "v": 80,
+    "src": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acContinuousW": {
+    "v": 600,
+    "src": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acSurgeW": {
+    "v": 1200,
+    "src": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acVolts": {
+    "v": "120V",
+    "src": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acOutlets": {
+    "v": 2,
+    "src": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "usbCPorts": {
+    "v": 2,
+    "src": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "usbAPorts": {
+    "v": 2,
+    "src": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "car12vOutlets": {
+    "v": 1,
+    "src": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "wirelessCharging": {
+    "v": true,
+    "src": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "15W max"
+   },
+   "solarInputW": {
+    "v": 220,
+    "src": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "solarVocMin": {
+    "v": 12,
+    "src": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "solarVocMax": {
+    "v": 60,
+    "src": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acChargeW": {
+    "v": 400,
+    "src": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acChargeTimeMin": {
+    "v": 60,
+    "src": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: '0-99% in 1 Hour'"
+   },
+   "weightLb": {
+    "v": 12.35,
+    "src": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 5.6 kg / 12.35 lb"
+   },
+   "lengthIn": {
+    "v": 7.6,
+    "src": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page lists 7.6 x 7.5 x 11.2 in only; axis order not labelled"
+   },
+   "widthIn": {
+    "v": 7.5,
+    "src": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "heightIn": {
+    "v": 11.2,
+    "src": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "warrantyYears": {
+    "v": 5,
+    "src": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "upsMs": {
+    "v": 10,
+    "src": "https://iallpowers.com/products/allpowersportable-power-station-r600-600w-299wh-with-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   }
+  },
+  "conflicts": [],
+  "notes": [
+   "Listed sold out on the US store; the Beige color is a separate listing at $218."
+  ]
+ },
+ {
+  "id": "allpowers-s700",
+  "brand": "allpowers",
+  "model": "S700",
+  "kind": "station",
+  "makerUrl": "https://iallpowers.com/products/700w-portable-power-station",
+  "manualUrl": null,
+  "shopify": {
+   "host": "iallpowers.com",
+   "handle": "700w-portable-power-station",
+   "variant": "S700"
+  },
+  "page": null,
+  "amazonAsin": null,
+  "specs": {
+   "capacityWh": {
+    "v": 606,
+    "src": "https://iallpowers.com/products/700w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "chemistry": {
+    "v": null,
+    "src": "https://iallpowers.com/products/700w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page says 'Ternary lithium battery'; type not stated"
+   },
+   "cycles": {
+    "v": 1000,
+    "src": "https://iallpowers.com/products/700w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: '1000+ life cycles'; retention % not stated"
+   },
+   "acContinuousW": {
+    "v": 700,
+    "src": "https://iallpowers.com/products/700w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 'Rated Power 700W'"
+   },
+   "acSurgeW": {
+    "v": 1400,
+    "src": "https://iallpowers.com/products/700w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 'Peak Power 1400W'"
+   },
+   "acVolts": {
+    "v": "120V",
+    "src": "https://iallpowers.com/products/700w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 110V/60Hz"
+   },
+   "acOutlets": {
+    "v": 2,
+    "src": "https://iallpowers.com/products/700w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "usbCPorts": {
+    "v": 1,
+    "src": "https://iallpowers.com/products/700w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "usbCMaxW": {
+    "v": 100,
+    "src": "https://iallpowers.com/products/700w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "usbAPorts": {
+    "v": 3,
+    "src": "https://iallpowers.com/products/700w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "car12vOutlets": {
+    "v": 1,
+    "src": "https://iallpowers.com/products/700w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "dcOutlets": {
+    "v": 2,
+    "src": "https://iallpowers.com/products/700w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "solarInputW": {
+    "v": null,
+    "src": "https://iallpowers.com/products/700w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page gives 100-140 W in the feature list and 100 W in the FAQ"
+   },
+   "solarVocMin": {
+    "v": 12.7,
+    "src": "https://iallpowers.com/products/700w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "solarVocMax": {
+    "v": 24,
+    "src": "https://iallpowers.com/products/700w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acChargeTo80Min": {
+    "v": 90,
+    "src": "https://iallpowers.com/products/700w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: '1.5 Hours from 0% to 80%'; 'fully in 3 hours'"
+   },
+   "weightLb": {
+    "v": 11.68,
+    "src": "https://iallpowers.com/products/700w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 5.3 kg / 11.68 lb"
+   },
+   "lengthIn": {
+    "v": 10.4,
+    "src": "https://iallpowers.com/products/700w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page lists 10.4 x 5.5 x 7 in only; axis order not labelled"
+   },
+   "widthIn": {
+    "v": 5.5,
+    "src": "https://iallpowers.com/products/700w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "heightIn": {
+    "v": 7,
+    "src": "https://iallpowers.com/products/700w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "warrantyYears": {
+    "v": 5,
+    "src": "https://iallpowers.com/products/700w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "expandable": {
+    "v": false,
+    "src": "https://iallpowers.com/products/700w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 'could not support change the battery or expanded battery capacity'"
+   }
+  },
+  "conflicts": [
+   {
+    "field": "solarInputW",
+    "values": [
+     100,
+     140
+    ],
+    "srcs": [
+     "https://iallpowers.com/products/700w-portable-power-station"
+    ],
+    "note": "feature list '100W-140w MPPT' vs FAQ '100W'"
+   }
+  ],
+  "notes": [
+   "Listed sold out on the US store."
+  ]
+ },
+ {
+  "id": "allpowers-p1800",
+  "brand": "allpowers",
+  "model": "P1800",
+  "kind": "station",
+  "makerUrl": "https://iallpowers.com/products/allpowers-p1800-portable-power-station-1024wh-1800w",
+  "manualUrl": null,
+  "shopify": {
+   "host": "iallpowers.com",
+   "handle": "allpowers-p1800-portable-power-station-1024wh-1800w",
+   "variant": "Default Title"
+  },
+  "page": null,
+  "amazonAsin": null,
+  "specs": {
+   "capacityWh": {
+    "v": 1024,
+    "src": "https://iallpowers.com/products/allpowers-p1800-portable-power-station-1024wh-1800w",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "chemistry": {
+    "v": "LFP",
+    "src": "https://iallpowers.com/products/allpowers-p1800-portable-power-station-1024wh-1800w",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "cycles": {
+    "v": 3000,
+    "src": "https://iallpowers.com/products/allpowers-p1800-portable-power-station-1024wh-1800w",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: '3000+ cycles, >=70% remaining capacity'"
+   },
+   "cyclesToPct": {
+    "v": 70,
+    "src": "https://iallpowers.com/products/allpowers-p1800-portable-power-station-1024wh-1800w",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acContinuousW": {
+    "v": 1800,
+    "src": "https://iallpowers.com/products/allpowers-p1800-portable-power-station-1024wh-1800w",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: '1800W Rated'"
+   },
+   "acSurgeW": {
+    "v": 3600,
+    "src": "https://iallpowers.com/products/allpowers-p1800-portable-power-station-1024wh-1800w",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page labels it '3600W Peak'"
+   },
+   "solarInputW": {
+    "v": 650,
+    "src": "https://iallpowers.com/products/allpowers-p1800-portable-power-station-1024wh-1800w",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "solarVocMin": {
+    "v": 11,
+    "src": "https://iallpowers.com/products/allpowers-p1800-portable-power-station-1024wh-1800w",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 11-60V input voltage"
+   },
+   "solarVocMax": {
+    "v": 95,
+    "src": "https://iallpowers.com/products/allpowers-p1800-portable-power-station-1024wh-1800w",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 95V open-circuit voltage"
+   },
+   "solarInputs": {
+    "v": 1,
+    "src": "https://iallpowers.com/products/allpowers-p1800-portable-power-station-1024wh-1800w",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page lists one XT60 input"
+   },
+   "acChargeW": {
+    "v": 1200,
+    "src": "https://iallpowers.com/products/allpowers-p1800-portable-power-station-1024wh-1800w",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "Fast Mode 1200 W; Standard 800 W; Silent 500 W"
+   },
+   "acChargeTo80Min": {
+    "v": 60,
+    "src": "https://iallpowers.com/products/allpowers-p1800-portable-power-station-1024wh-1800w",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: '0-80% in about 1 hour'"
+   },
+   "upsMs": {
+    "v": 10,
+    "src": "https://iallpowers.com/products/allpowers-p1800-portable-power-station-1024wh-1800w",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: '<=10ms automatic switchover'"
+   },
+   "launchYear": {
+    "v": 2026,
+    "src": "https://iallpowers.com/products/allpowers-p1800-portable-power-station-1024wh-1800w",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "US store listing published 2026-06-29 (feed published_at)"
+   }
+  },
+  "conflicts": [],
+  "notes": [
+   "Weight, dimensions, warranty and outlet counts not on page."
+  ]
+ },
+ {
+  "id": "allpowers-r1500-lite",
+  "brand": "allpowers",
+  "model": "R1500 LITE",
+  "kind": "station",
+  "makerUrl": "https://iallpowers.com/products/allpowers-r1500-lite-portable-power-station",
+  "manualUrl": null,
+  "shopify": {
+   "host": "iallpowers.com",
+   "handle": "allpowers-r1500-lite-portable-power-station",
+   "variant": "Default Title"
+  },
+  "page": null,
+  "amazonAsin": null,
+  "specs": {
+   "capacityWh": {
+    "v": 1056,
+    "src": "https://iallpowers.com/products/allpowers-r1500-lite-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "chemistry": {
+    "v": "LFP",
+    "src": "https://iallpowers.com/products/allpowers-r1500-lite-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page spells it 'LiFeP04' / 'LiFePO4'"
+   },
+   "cycles": {
+    "v": 3500,
+    "src": "https://iallpowers.com/products/allpowers-r1500-lite-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 'over 3500 charging cycles'; retention % not stated"
+   },
+   "acContinuousW": {
+    "v": 1600,
+    "src": "https://iallpowers.com/products/allpowers-r1500-lite-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: '1600W Pure Sine Wave Inverter (3200W peak)'"
+   },
+   "acSurgeW": {
+    "v": 3200,
+    "src": "https://iallpowers.com/products/allpowers-r1500-lite-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "labelled 'Surged 3200W' / '3200W peak'"
+   },
+   "acOutlets": {
+    "v": 4,
+    "src": "https://iallpowers.com/products/allpowers-r1500-lite-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "usbCPorts": {
+    "v": 2,
+    "src": "https://iallpowers.com/products/allpowers-r1500-lite-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "usbCMaxW": {
+    "v": 100,
+    "src": "https://iallpowers.com/products/allpowers-r1500-lite-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "'100WMax'; unclear if per port"
+   },
+   "usbAPorts": {
+    "v": 2,
+    "src": "https://iallpowers.com/products/allpowers-r1500-lite-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "solarInputW": {
+    "v": 650,
+    "src": "https://iallpowers.com/products/allpowers-r1500-lite-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "solarVocMin": {
+    "v": 12,
+    "src": "https://iallpowers.com/products/allpowers-r1500-lite-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "solarVocMax": {
+    "v": 95,
+    "src": "https://iallpowers.com/products/allpowers-r1500-lite-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acChargeW": {
+    "v": 1200,
+    "src": "https://iallpowers.com/products/allpowers-r1500-lite-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acChargeTimeMin": {
+    "v": 90,
+    "src": "https://iallpowers.com/products/allpowers-r1500-lite-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 'Maximum 1200W AC input 0-100% within 1.5 hours'"
+   },
+   "weightLb": {
+    "v": 33.1,
+    "src": "https://iallpowers.com/products/allpowers-r1500-lite-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 15 kg x 2.20462 = 33.07 lb"
+   },
+   "lengthIn": {
+    "v": 16.26,
+    "src": "https://iallpowers.com/products/allpowers-r1500-lite-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "41.3*31.2*26.5 cm (16.26*12.28*10.43 in) as listed; axis order not labelled"
+   },
+   "widthIn": {
+    "v": 12.28,
+    "src": "https://iallpowers.com/products/allpowers-r1500-lite-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "heightIn": {
+    "v": 10.43,
+    "src": "https://iallpowers.com/products/allpowers-r1500-lite-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "upsMs": {
+    "v": 15,
+    "src": "https://iallpowers.com/products/allpowers-r1500-lite-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   }
+  },
+  "conflicts": [],
+  "notes": [
+   "Spec table on the US page shows AC outlets as '4x/220-240V' and AC input '220-240V'; voltage left out because it looks like an EU spec table.",
+   "Warranty not stated on page; not expandable-listed."
+  ]
+ },
+ {
+  "id": "allpowers-r1500",
+  "brand": "allpowers",
+  "model": "R1500",
+  "kind": "station",
+  "makerUrl": "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery",
+  "manualUrl": null,
+  "shopify": {
+   "host": "iallpowers.com",
+   "handle": "allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery",
+   "variant": "R1500"
+  },
+  "page": null,
+  "amazonAsin": null,
+  "specs": {
+   "capacityWh": {
+    "v": 1152,
+    "src": "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "chemistry": {
+    "v": "LFP",
+    "src": "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "cycles": {
+    "v": 3500,
+    "src": "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 'over 3500 charging cycles'; retention % not stated"
+   },
+   "acContinuousW": {
+    "v": 1800,
+    "src": "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acSurgeW": {
+    "v": 3000,
+    "src": "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acVolts": {
+    "v": "120V",
+    "src": "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acOutlets": {
+    "v": 4,
+    "src": "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "usbCPorts": {
+    "v": 2,
+    "src": "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "usbAPorts": {
+    "v": 2,
+    "src": "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "wirelessCharging": {
+    "v": true,
+    "src": "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "2*30W max"
+   },
+   "solarInputW": {
+    "v": 650,
+    "src": "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "solarVocMin": {
+    "v": 12,
+    "src": "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "solarVocMax": {
+    "v": 60,
+    "src": "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acChargeW": {
+    "v": 1500,
+    "src": "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 'Maximum 1500W AC input'; its own input spec reads 100-120V 6.8A max"
+   },
+   "acChargeTo80Min": {
+    "v": 45,
+    "src": "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "weightLb": {
+    "v": 36.8,
+    "src": "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 16.7 kg (36.8 lbs)"
+   },
+   "lengthIn": {
+    "v": 16.25,
+    "src": "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "413*312*265 mm (16.25*12.28*10.43 in) as listed; axis order not labelled"
+   },
+   "widthIn": {
+    "v": 12.28,
+    "src": "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "heightIn": {
+    "v": 10.43,
+    "src": "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "warrantyYears": {
+    "v": 5,
+    "src": "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "upsMs": {
+    "v": 15,
+    "src": "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "expandable": {
+    "v": true,
+    "src": "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: expandable with 3x B1000 expansion battery; B1000 is not sold as its own product on the US store"
+   },
+   "maxCapacityWh": {
+    "v": 4608,
+    "src": "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery",
+    "pg": null,
+    "at": "2026-11-04",
+    "note": "from the site's earlier read of the maker page (src/data/products.ts)"
+   }
+  },
+  "conflicts": [
+   {
+    "field": "acChargeW",
+    "values": [
+     1500,
+     "100-120V 6.8A max (~680-816 W)"
+    ],
+    "srcs": [
+     "https://iallpowers.com/products/allpowers-r1500-portable-home-backup-power-station-1800w-1152wh-lifep04-battery"
+    ],
+    "note": "feature list says 1500 W max AC input; spec table input rating is 100-120V 6.8A"
+   }
+  ],
+  "notes": [
+   "Listed sold out on the US store; page also shows a pre-order label.",
+   "B1000 expansion battery named on the page but the US 'Expansion Battery' collection is empty, so no expansion-battery record."
+  ]
+ },
+ {
+  "id": "allpowers-s2000-pro",
+  "brand": "allpowers",
+  "model": "S2000 Pro",
+  "kind": "station",
+  "makerUrl": "https://iallpowers.com/products/allpowers-2400w-portable-power-station",
+  "manualUrl": null,
+  "shopify": {
+   "host": "iallpowers.com",
+   "handle": "allpowers-2400w-portable-power-station",
+   "variant": "Default Title"
+  },
+  "page": null,
+  "amazonAsin": null,
+  "specs": {
+   "capacityWh": {
+    "v": 1451,
+    "src": "https://iallpowers.com/products/allpowers-2400w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "chemistry": {
+    "v": "NMC",
+    "src": "https://iallpowers.com/products/allpowers-2400w-portable-power-station",
+    "pg": null,
+    "at": "2026-11-04",
+    "note": "from the site's earlier read of the maker page (src/data/products.ts)"
+   },
+   "cycles": {
+    "v": 2500,
+    "src": "https://iallpowers.com/products/allpowers-2400w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: '2,500+ Life Cycles to 80%'"
+   },
+   "cyclesToPct": {
+    "v": 80,
+    "src": "https://iallpowers.com/products/allpowers-2400w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acContinuousW": {
+    "v": 2400,
+    "src": "https://iallpowers.com/products/allpowers-2400w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acSurgeW": {
+    "v": 4000,
+    "src": "https://iallpowers.com/products/allpowers-2400w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acVolts": {
+    "v": "120V",
+    "src": "https://iallpowers.com/products/allpowers-2400w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acOutlets": {
+    "v": 4,
+    "src": "https://iallpowers.com/products/allpowers-2400w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "usbCPorts": {
+    "v": 2,
+    "src": "https://iallpowers.com/products/allpowers-2400w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "usbCMaxW": {
+    "v": 100,
+    "src": "https://iallpowers.com/products/allpowers-2400w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 5V-20V/5A (PD 100W Max)"
+   },
+   "usbAPorts": {
+    "v": 4,
+    "src": "https://iallpowers.com/products/allpowers-2400w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "car12vOutlets": {
+    "v": 1,
+    "src": "https://iallpowers.com/products/allpowers-2400w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "solarInputW": {
+    "v": 1000,
+    "src": "https://iallpowers.com/products/allpowers-2400w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "solarVocMin": {
+    "v": 12,
+    "src": "https://iallpowers.com/products/allpowers-2400w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "solarVocMax": {
+    "v": 150,
+    "src": "https://iallpowers.com/products/allpowers-2400w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acChargeW": {
+    "v": 1500,
+    "src": "https://iallpowers.com/products/allpowers-2400w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "weightLb": {
+    "v": 28.66,
+    "src": "https://iallpowers.com/products/allpowers-2400w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 13 kg / 28.66 lb"
+   },
+   "lengthIn": {
+    "v": 14.76,
+    "src": "https://iallpowers.com/products/allpowers-2400w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "37.5 x 24.5 x 25 cm (14.76 x 9.64 x 9.84 in) as listed; axis order not labelled"
+   },
+   "widthIn": {
+    "v": 9.64,
+    "src": "https://iallpowers.com/products/allpowers-2400w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "heightIn": {
+    "v": 9.84,
+    "src": "https://iallpowers.com/products/allpowers-2400w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "warrantyYears": {
+    "v": 5,
+    "src": "https://iallpowers.com/products/allpowers-2400w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "launchYear": {
+    "v": 2022,
+    "src": "https://iallpowers.com/products/allpowers-2400w-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "US store listing published 2022-02-16 (feed published_at)"
+   }
+  },
+  "conflicts": [
+   {
+    "field": "solarInputW",
+    "values": [
+     1000,
+     650
+    ],
+    "srcs": [
+     "https://iallpowers.com/products/allpowers-2400w-portable-power-station"
+    ],
+    "note": "spec table and feature list 1000 W vs FAQ 650 W; 1000 kept"
+   },
+   {
+    "field": "capacityWh",
+    "values": [
+     1451,
+     1415
+    ],
+    "srcs": [
+     "https://iallpowers.com/products/allpowers-2400w-portable-power-station"
+    ],
+    "note": "specs 1451 Wh; FAQ runtime example uses 1415 Wh"
+   }
+  ],
+  "notes": [
+   "No UPS switchover figure and no expansion battery on page."
+  ]
+ },
+ {
+  "id": "allpowers-r2500-v2",
+  "brand": "allpowers",
+  "model": "R2500 V2",
+  "kind": "station",
+  "makerUrl": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh",
+  "manualUrl": null,
+  "shopify": {
+   "host": "iallpowers.com",
+   "handle": "allpowers-r2500-v2-portable-power-station-2500w-1920wh",
+   "variant": "R2500 v2"
+  },
+  "page": null,
+  "amazonAsin": null,
+  "specs": {
+   "capacityWh": {
+    "v": 1920,
+    "src": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "chemistry": {
+    "v": "LFP",
+    "src": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "cycles": {
+    "v": 3500,
+    "src": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 'exceeds 3500'; retention % not stated"
+   },
+   "acContinuousW": {
+    "v": 2500,
+    "src": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acVolts": {
+    "v": "120V",
+    "src": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acOutlets": {
+    "v": 4,
+    "src": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "usbCPorts": {
+    "v": 2,
+    "src": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "usbAPorts": {
+    "v": 4,
+    "src": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "car12vOutlets": {
+    "v": 2,
+    "src": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page lists '2* DC5525 / Car Port' as one combined entry"
+   },
+   "solarInputW": {
+    "v": 1000,
+    "src": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "solarVocMin": {
+    "v": 12,
+    "src": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "solarVocMax": {
+    "v": 150,
+    "src": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acChargeW": {
+    "v": 1500,
+    "src": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acChargeTimeMin": {
+    "v": 90,
+    "src": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: '0-100% fast AC charging in about 1.5 hours'"
+   },
+   "weightLb": {
+    "v": 63.93,
+    "src": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 29 kg / 63.93 lbs"
+   },
+   "lengthIn": {
+    "v": 17.95,
+    "src": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "456x360x346 mm (17.95x14.17x13.62 in) as listed; axis order not labelled"
+   },
+   "widthIn": {
+    "v": 14.17,
+    "src": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "heightIn": {
+    "v": 13.62,
+    "src": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "warrantyYears": {
+    "v": 5,
+    "src": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "upsMs": {
+    "v": 15,
+    "src": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "launchYear": {
+    "v": 2026,
+    "src": "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "US store listing published 2026-06-26 (feed published_at)"
+   }
+  },
+  "conflicts": [
+   {
+    "field": "acSurgeW",
+    "values": [
+     4000,
+     5000
+    ],
+    "srcs": [
+     "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh"
+    ],
+    "note": "spec table 'Surged 4000W' vs feature list '5000W peak'; left null"
+   },
+   {
+    "field": "capacityWh",
+    "values": [
+     1920,
+     2016
+    ],
+    "srcs": [
+     "https://iallpowers.com/products/allpowers-r2500-v2-portable-power-station-2500w-1920wh"
+    ],
+    "note": "spec table and feature list 1920 Wh; marketing copy and comparison table 2016 Wh (the older R2500 Plus); 1920 kept"
+   }
+  ],
+  "notes": [
+   "Page names no expansion battery; expandable left unset."
+  ]
+ },
+ {
+  "id": "allpowers-r3500",
+  "brand": "allpowers",
+  "model": "R3500",
+  "kind": "station",
+  "makerUrl": "https://iallpowers.com/products/allpowers-r3500-portable-power-station-3200w-3168wh",
+  "manualUrl": null,
+  "shopify": {
+   "host": "iallpowers.com",
+   "handle": "allpowers-r3500-portable-power-station-3200w-3168wh",
+   "variant": "Default Title"
+  },
+  "page": null,
+  "amazonAsin": null,
+  "specs": {
+   "capacityWh": {
+    "v": 3168,
+    "src": "https://iallpowers.com/products/allpowers-r3500-portable-power-station-3200w-3168wh",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "chemistry": {
+    "v": "LFP",
+    "src": "https://iallpowers.com/products/allpowers-r3500-portable-power-station-3200w-3168wh",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "cycles": {
+    "v": 3500,
+    "src": "https://iallpowers.com/products/allpowers-r3500-portable-power-station-3200w-3168wh",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 'over 3,500 charging cycles'; retention % not stated"
+   },
+   "acContinuousW": {
+    "v": 3200,
+    "src": "https://iallpowers.com/products/allpowers-r3500-portable-power-station-3200w-3168wh",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acSurgeW": {
+    "v": 6000,
+    "src": "https://iallpowers.com/products/allpowers-r3500-portable-power-station-3200w-3168wh",
+    "pg": null,
+    "at": "2026-11-14",
+    "note": "from the site's earlier read of the maker page (src/data/products.ts)"
+   },
+   "acVolts": {
+    "v": "120V",
+    "src": "https://iallpowers.com/products/allpowers-r3500-portable-power-station-3200w-3168wh",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "solarInputW": {
+    "v": 2000,
+    "src": "https://iallpowers.com/products/allpowers-r3500-portable-power-station-3200w-3168wh",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "solarVocMin": {
+    "v": 12,
+    "src": "https://iallpowers.com/products/allpowers-r3500-portable-power-station-3200w-3168wh",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "solarVocMax": {
+    "v": 150,
+    "src": "https://iallpowers.com/products/allpowers-r3500-portable-power-station-3200w-3168wh",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acChargeW": {
+    "v": 1500,
+    "src": "https://iallpowers.com/products/allpowers-r3500-portable-power-station-3200w-3168wh",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "weightLb": {
+    "v": 93.0,
+    "src": "https://iallpowers.com/products/allpowers-r3500-portable-power-station-3200w-3168wh",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 93.00 lbs / 42.00 kg"
+   },
+   "lengthIn": {
+    "v": 20.86,
+    "src": "https://iallpowers.com/products/allpowers-r3500-portable-power-station-3200w-3168wh",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "530*360*345 mm (20.86*14.17*13.58 in) as listed; axis order not labelled"
+   },
+   "widthIn": {
+    "v": 14.17,
+    "src": "https://iallpowers.com/products/allpowers-r3500-portable-power-station-3200w-3168wh",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "heightIn": {
+    "v": 13.58,
+    "src": "https://iallpowers.com/products/allpowers-r3500-portable-power-station-3200w-3168wh",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "warrantyYears": {
+    "v": 5,
+    "src": "https://iallpowers.com/products/allpowers-r3500-portable-power-station-3200w-3168wh",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "upsMs": {
+    "v": 15,
+    "src": "https://iallpowers.com/products/allpowers-r3500-portable-power-station-3200w-3168wh",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "spec table 'Under 15ms'"
+   },
+   "expandable": {
+    "v": true,
+    "src": "https://iallpowers.com/products/allpowers-r3500-portable-power-station-3200w-3168wh",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: '1*R3500+1*B3000'"
+   },
+   "maxCapacityWh": {
+    "v": 6336,
+    "src": "https://iallpowers.com/products/allpowers-r3500-portable-power-station-3200w-3168wh",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: '3,168Wh-6,336Wh / 1*R3500+1*B3000'"
+   },
+   "launchYear": {
+    "v": 2023,
+    "src": "https://iallpowers.com/products/allpowers-r3500-portable-power-station-3200w-3168wh",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "US store listing published 2023-06-08 (feed published_at)"
+   }
+  },
+  "conflicts": [
+   {
+    "field": "acSurgeW",
+    "values": [
+     6000,
+     7000
+    ],
+    "srcs": [
+     "https://iallpowers.com/products/allpowers-r3500-portable-power-station-3200w-3168wh"
+    ],
+    "note": "spec table 'Surged 6000W' vs feature list '7000W peak'; left null"
+   },
+   {
+    "field": "solarInputs",
+    "values": [
+     1,
+     2
+    ],
+    "srcs": [
+     "https://iallpowers.com/products/allpowers-r3500-portable-power-station-3200w-3168wh"
+    ],
+    "note": "listing shows one XT60 input; a reviewer reports two PV inputs; left unset"
+   }
+  ],
+  "notes": [
+   "B3000 expansion battery named on page but the US 'Expansion Battery' collection is empty, so no expansion-battery record.",
+   "Page says UPS mode output max is 1500 W."
+  ]
+ },
+ {
+  "id": "allpowers-r4000",
+  "brand": "allpowers",
+  "model": "R4000",
+  "kind": "station",
+  "makerUrl": "https://iallpowers.com/products/allpowers-r4000-power-station",
+  "manualUrl": null,
+  "shopify": {
+   "host": "iallpowers.com",
+   "handle": "allpowers-r4000-power-station",
+   "variant": "Default Title"
+  },
+  "page": null,
+  "amazonAsin": null,
+  "specs": {
+   "capacityWh": {
+    "v": 3456,
+    "src": "https://iallpowers.com/products/allpowers-r4000-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "chemistry": {
+    "v": "LFP",
+    "src": "https://iallpowers.com/products/allpowers-r4000-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "cycles": {
+    "v": 3500,
+    "src": "https://iallpowers.com/products/allpowers-r4000-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 'over 3,500 life cycles to 80%'"
+   },
+   "cyclesToPct": {
+    "v": 80,
+    "src": "https://iallpowers.com/products/allpowers-r4000-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acSurgeW": {
+    "v": 6000,
+    "src": "https://iallpowers.com/products/allpowers-r4000-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acVolts": {
+    "v": "120V",
+    "src": "https://iallpowers.com/products/allpowers-r4000-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "RV output listed '100V-120V 3000W'"
+   },
+   "acOutlets": {
+    "v": 4,
+    "src": "https://iallpowers.com/products/allpowers-r4000-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 'AC output port x 4'"
+   },
+   "usbCPorts": {
+    "v": 2,
+    "src": "https://iallpowers.com/products/allpowers-r4000-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "usbCMaxW": {
+    "v": 100,
+    "src": "https://iallpowers.com/products/allpowers-r4000-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 100W max per port, total 200W"
+   },
+   "usbAPorts": {
+    "v": 4,
+    "src": "https://iallpowers.com/products/allpowers-r4000-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "car12vOutlets": {
+    "v": 1,
+    "src": "https://iallpowers.com/products/allpowers-r4000-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "solarInputW": {
+    "v": 2000,
+    "src": "https://iallpowers.com/products/allpowers-r4000-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "solarVocMin": {
+    "v": 12,
+    "src": "https://iallpowers.com/products/allpowers-r4000-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "solarInputs": {
+    "v": 1,
+    "src": "https://iallpowers.com/products/allpowers-r4000-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "FAQ: one XT60 port"
+   },
+   "acChargeW": {
+    "v": 2000,
+    "src": "https://iallpowers.com/products/allpowers-r4000-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acChargeTimeMin": {
+    "v": 120,
+    "src": "https://iallpowers.com/products/allpowers-r4000-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 0-100% in 2 hours with single AC input"
+   },
+   "weightLb": {
+    "v": 99.2,
+    "src": "https://iallpowers.com/products/allpowers-r4000-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 99.2 lbs / 45 kg"
+   },
+   "lengthIn": {
+    "v": 21.25,
+    "src": "https://iallpowers.com/products/allpowers-r4000-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page lists 21.25 x 19.29 x 11.81 in only; axis order not labelled"
+   },
+   "widthIn": {
+    "v": 19.29,
+    "src": "https://iallpowers.com/products/allpowers-r4000-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "heightIn": {
+    "v": 11.81,
+    "src": "https://iallpowers.com/products/allpowers-r4000-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "warrantyYears": {
+    "v": 5,
+    "src": "https://iallpowers.com/products/allpowers-r4000-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: '5-year warranty for power stations'"
+   },
+   "launchYear": {
+    "v": 2022,
+    "src": "https://iallpowers.com/products/allpowers-r4000-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "US store listing published 2022-12-27 (feed published_at)"
+   }
+  },
+  "conflicts": [
+   {
+    "field": "acContinuousW",
+    "values": [
+     3600,
+     4000
+    ],
+    "srcs": [
+     "https://iallpowers.com/products/allpowers-r4000-power-station"
+    ],
+    "note": "spec table and description 3600 W vs feature list and FAQ 4000 W; left null"
+   },
+   {
+    "field": "solarVocMax",
+    "values": [
+     60,
+     150
+    ],
+    "srcs": [
+     "https://iallpowers.com/products/allpowers-r4000-power-station"
+    ],
+    "note": "feature list and one spec table 12-60 V vs a second table 12-150 V; left null"
+   },
+   {
+    "field": "capacityWh",
+    "values": [
+     3456,
+     3600
+    ],
+    "srcs": [
+     "https://iallpowers.com/products/allpowers-r4000-power-station"
+    ],
+    "note": "spec table 3456; kit names say 3600; 3456 kept"
+   }
+  ],
+  "notes": [
+   "Listed sold out on the US store; older model (2022) still listed.",
+   "Expandable not stated on page."
+  ]
+ },
+ {
   "id": "anker-solix-c300",
   "brand": "anker",
   "model": "SOLIX C300",
@@ -8993,6 +10493,673 @@
   ]
  },
  {
+  "id": "growatt-infinity-2000-pro",
+  "brand": "growatt",
+  "model": "INFINITY 2000 PRO",
+  "kind": "station",
+  "makerUrl": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+  "manualUrl": null,
+  "shopify": {
+   "host": "growattportable.com",
+   "handle": "growatt-infinity-2000-pro-portable-power-station",
+   "variant": "INFINITY 2000 PRO"
+  },
+  "page": null,
+  "amazonAsin": null,
+  "specs": {
+   "capacityWh": {
+    "v": 2048,
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "chemistry": {
+    "v": "LFP",
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "cycles": {
+    "v": 4000,
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: '4000 Cycles to 80% Capacity'"
+   },
+   "cyclesToPct": {
+    "v": 80,
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acContinuousW": {
+    "v": 2400,
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-11-04",
+    "note": "from the site's earlier read of the maker page (src/data/products.ts)"
+   },
+   "acSurgeW": {
+    "v": 4800,
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acBoostW": {
+    "v": 3400,
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 'Watt+ boost 3400W'"
+   },
+   "acVolts": {
+    "v": "120V",
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acOutlets": {
+    "v": 4,
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "4 AC outlets plus 1 TT-30 listed separately"
+   },
+   "tt30": {
+    "v": 1,
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "usbCPorts": {
+    "v": 2,
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "usbCMaxW": {
+    "v": 100,
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "usbAPorts": {
+    "v": 4,
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "car12vOutlets": {
+    "v": 1,
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "dcOutlets": {
+    "v": 3,
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "2x DC5521 + 1 Anderson output"
+   },
+   "solarInputW": {
+    "v": 1200,
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "solarVocMin": {
+    "v": 12,
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acChargeW": {
+    "v": 1800,
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "weightLb": {
+    "v": 51,
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: about 51 lb (23 kg)"
+   },
+   "lengthIn": {
+    "v": 17.99,
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "457x247x310 mm (17.99x9.72x12.20 in) as listed; axis order not labelled"
+   },
+   "widthIn": {
+    "v": 9.72,
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "heightIn": {
+    "v": 12.2,
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "warrantyYears": {
+    "v": 5,
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "upsMs": {
+    "v": 20,
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-11-04",
+    "note": "from the site's earlier read of the maker page (src/data/products.ts)"
+   },
+   "expandable": {
+    "v": true,
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "maxCapacityWh": {
+    "v": 6144,
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "compatibleBatteries": {
+    "v": [
+     "growatt-infinity-2000-extra-battery",
+     "growatt-infinity-2000-pro-extra-battery"
+    ],
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "launchYear": {
+    "v": 2025,
+    "src": "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "feed published_at 2025-01-14"
+   }
+  },
+  "conflicts": [
+   {
+    "field": "acContinuousW",
+    "values": [
+     2200,
+     2400
+    ],
+    "srcs": [
+     "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station"
+    ],
+    "note": "title and feature heading say 2200 W; AC output spec says 2400 W; left null"
+   },
+   {
+    "field": "solarVocMax",
+    "values": [
+     60,
+     150
+    ],
+    "srcs": [
+     "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station"
+    ],
+    "note": "spec table 12-60 V vs FAQ 12-150 V; left null"
+   },
+   {
+    "field": "acChargeTimeMin",
+    "values": [
+     96,
+     120
+    ],
+    "srcs": [
+     "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station"
+    ],
+    "note": "1.6 h vs 2 h on the same page; left null"
+   },
+   {
+    "field": "upsMs",
+    "values": [
+     15,
+     20
+    ],
+    "srcs": [
+     "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station"
+    ],
+    "note": "'<15ms' vs '20ms'; left null"
+   },
+   {
+    "field": "acOutlets",
+    "values": [
+     4,
+     5
+    ],
+    "srcs": [
+     "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station",
+     "https://growattportable.com/products/growatt-infinity-2000-pro-portable-power-station"
+    ],
+    "note": "Dec 4 read vs site product data read 2026-11-04"
+   }
+  ],
+  "notes": [
+   "Page calls it EPS, not UPS.",
+   "compatibleBatteries: the Pro page names the INFINITY 2000 Extra Battery as compatible with both; the Pro Extra Battery listing is listed as well by name only."
+  ]
+ },
+ {
+  "id": "growatt-helios-3600",
+  "brand": "growatt",
+  "model": "HELIOS 3600",
+  "kind": "station",
+  "makerUrl": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+  "manualUrl": null,
+  "shopify": {
+   "host": "growattportable.com",
+   "handle": "growatt-helios-3600-portable-power-station",
+   "variant": "HELIOS 3600"
+  },
+  "page": null,
+  "amazonAsin": null,
+  "specs": {
+   "capacityWh": {
+    "v": 3686,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: '51.2V*72Ah (3686.4Wh)'"
+   },
+   "chemistry": {
+    "v": "LFP",
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "cycles": {
+    "v": 4000,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: '4000+ Cycles'; retention % not stated"
+   },
+   "acContinuousW": {
+    "v": 3600,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 'Continuous: 3600W total'; 120V 20A outlets 2400W max total 3600W"
+   },
+   "acBoostW": {
+    "v": 4500,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 'Watt+ boost up to 4500W'"
+   },
+   "acVolts": {
+    "v": "120/240V",
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "120V 20A outlets plus one 240V outlet (2200W max); 240V whole-home needs two units"
+   },
+   "acOutlets": {
+    "v": 6,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-11-14",
+    "note": "from the site's earlier read of the maker page (src/data/products.ts)"
+   },
+   "tt30": {
+    "v": 1,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "usbCPorts": {
+    "v": 4,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "usbCMaxW": {
+    "v": 100,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "usbAPorts": {
+    "v": 2,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "car12vOutlets": {
+    "v": 1,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "dcOutlets": {
+    "v": 3,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "2x DC5521 + 1 Anderson output"
+   },
+   "solarInputW": {
+    "v": 2000,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "solarVocMin": {
+    "v": 12,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "solarVocMax": {
+    "v": 60,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "acChargeW": {
+    "v": 3600,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "1800 W on 120 V; 3600 W on 240 V"
+   },
+   "acChargeTimeMin": {
+    "v": 90,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: about 1.5 h on 240 V; about 3 h on 120 V"
+   },
+   "weightLb": {
+    "v": 99,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: about 45 kg (99 lbs)"
+   },
+   "lengthIn": {
+    "v": 20.4,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "518*313*419 mm (20.4*12.3*16.5 in) as listed; axis order not labelled"
+   },
+   "widthIn": {
+    "v": 12.3,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "heightIn": {
+    "v": 16.5,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "warrantyYears": {
+    "v": 5,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "upsMs": {
+    "v": 20,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-11-14",
+    "note": "from the site's earlier read of the maker page (src/data/products.ts)"
+   },
+   "expandable": {
+    "v": true,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "maxCapacityWh": {
+    "v": 18086,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-11-14",
+    "note": "from the site's earlier read of the maker page (src/data/products.ts)"
+   },
+   "compatibleBatteries": {
+    "v": [
+     "growatt-helios-3600-extra-battery"
+    ],
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "launchYear": {
+    "v": 2024,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "feed published_at 2024-08-23"
+   }
+  },
+  "conflicts": [
+   {
+    "field": "upsMs",
+    "values": [
+     15,
+     20
+    ],
+    "srcs": [
+     "https://growattportable.com/products/growatt-helios-3600-portable-power-station"
+    ],
+    "note": "features say 15ms EPS; EPS description says within 20ms; left null"
+   },
+   {
+    "field": "maxCapacityWh",
+    "values": [
+     18432,
+     36000
+    ],
+    "srcs": [
+     "https://growattportable.com/products/growatt-helios-3600-portable-power-station"
+    ],
+    "note": "page says up to 4 extra batteries per primary unit (~18.4 kWh) and also expands to 36 kWh; left null"
+   }
+  ],
+  "notes": [
+   "Page lists no surge rating.",
+   "Page calls it EPS, not UPS.",
+   "Number of AC outlets not totalled: 4x 20A, 1x 240V and 1x TT-30 listed separately."
+  ]
+ },
+ {
+  "id": "growatt-infinity-2000-extra-battery",
+  "brand": "growatt",
+  "model": "INFINITY 2000 Extra Battery",
+  "kind": "expansion-battery",
+  "makerUrl": "https://growattportable.com/products/infinity-2000-extra-battery",
+  "manualUrl": null,
+  "shopify": {
+   "host": "growattportable.com",
+   "handle": "infinity-2000-extra-battery",
+   "variant": "Default Title"
+  },
+  "page": null,
+  "amazonAsin": null,
+  "specs": {
+   "capacityWh": {
+    "v": 2048,
+    "src": "https://growattportable.com/products/infinity-2000-extra-battery",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 2048Wh, 51.2V, 40Ah"
+   },
+   "chemistry": {
+    "v": "LFP",
+    "src": "https://growattportable.com/products/infinity-2000-extra-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "cycles": {
+    "v": 4000,
+    "src": "https://growattportable.com/products/infinity-2000-extra-battery",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "feature list '4000+ Cycles'; retention % not stated"
+   },
+   "weightLb": {
+    "v": 40,
+    "src": "https://growattportable.com/products/infinity-2000-extra-battery",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: about 40 lb (18 kg)"
+   },
+   "lengthIn": {
+    "v": 17.99,
+    "src": "https://growattportable.com/products/infinity-2000-extra-battery",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "457*247*310 mm (17.99*9.72*12.20 in) as listed; axis order not labelled"
+   },
+   "widthIn": {
+    "v": 9.72,
+    "src": "https://growattportable.com/products/infinity-2000-extra-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "heightIn": {
+    "v": 12.2,
+    "src": "https://growattportable.com/products/infinity-2000-extra-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   },
+   "warrantyYears": {
+    "v": 5,
+    "src": "https://growattportable.com/products/infinity-2000-extra-battery",
+    "pg": null,
+    "at": "2026-12-08"
+   }
+  },
+  "conflicts": [],
+  "notes": [
+   "Page: cannot be used independently; the INFINITY 2000 PRO page names this battery as compatible with the 2000 and 2000 PRO.",
+   "The older INFINITY 2000 (non-Pro) station is not in the current US feed and has no record."
+  ]
+ },
+ {
+  "id": "growatt-infinity-2000-pro-extra-battery",
+  "brand": "growatt",
+  "model": "INFINITY 2000 PRO Extra Battery",
+  "kind": "expansion-battery",
+  "makerUrl": "https://growattportable.com/products/infinity-2000-pro-extra-battery",
+  "manualUrl": null,
+  "shopify": {
+   "host": "growattportable.com",
+   "handle": "infinity-2000-pro-extra-battery",
+   "variant": "Default Title"
+  },
+  "page": null,
+  "amazonAsin": null,
+  "specs": {
+   "capacityWh": {
+    "v": 2048,
+    "src": "https://growattportable.com/products/infinity-2000-pro-extra-battery",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page text: '2048Wh Capacity, Expandable up to 6144Wh'"
+   },
+   "chemistry": {
+    "v": "LFP",
+    "src": "https://growattportable.com/products/infinity-2000-pro-extra-battery",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page text: 'LiFePO4 Battery'"
+   },
+   "cycles": {
+    "v": 4000,
+    "src": "https://growattportable.com/products/infinity-2000-pro-extra-battery",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page text: '4000+ Cycles'; retention % not stated"
+   },
+   "launchYear": {
+    "v": 2026,
+    "src": "https://growattportable.com/products/infinity-2000-pro-extra-battery",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "feed published_at 2026-03-04"
+   }
+  },
+  "conflicts": [
+   {
+    "field": "weightLb",
+    "values": [
+     51,
+     40
+    ],
+    "srcs": [
+     "https://growattportable.com/products/infinity-2000-pro-extra-battery",
+     "https://growattportable.com/products/infinity-2000-extra-battery"
+    ],
+    "note": "this page's spec table appears to be the main unit's (51 lb); the older Extra Battery page says 40 lb; weight left unset"
+   }
+  ],
+  "notes": [
+   "Page spec table shows the main-unit specs, so only the capacity, chemistry and cycle text is used."
+  ]
+ },
+ {
+  "id": "growatt-helios-3600-extra-battery",
+  "brand": "growatt",
+  "model": "HELIOS 3600 Extra Battery",
+  "kind": "expansion-battery",
+  "makerUrl": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+  "manualUrl": null,
+  "shopify": {
+   "host": "growattportable.com",
+   "handle": "growatt-helios-3600-portable-power-station",
+   "variant": "HELIOS 3600 Extra Battery"
+  },
+  "page": null,
+  "amazonAsin": null,
+  "specs": {
+   "capacityWh": {
+    "v": 3600,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page: 'Extra Battery is 3.6kWh per unit' (rounded figure; not given in Wh)"
+   },
+   "chemistry": {
+    "v": "LFP",
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page states the HELIOS 3600 system battery is LiFePO4; extra battery chemistry not separately stated"
+   },
+   "warrantyYears": {
+    "v": 5,
+    "src": "https://growattportable.com/products/growatt-helios-3600-portable-power-station",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "page '5 Years' for the HELIOS 3600 system"
+   }
+  },
+  "conflicts": [],
+  "notes": [
+   "Sold as a variant of the HELIOS 3600 product; weight and dimensions not listed. A 'HELIOS 3600+ Extra Battery' variant is a pack of two at $3,188."
+  ]
+ },
+ {
   "id": "jackery-explorer-240-v2",
   "brand": "jackery",
   "model": "Explorer 240 v2",
@@ -12933,6 +15100,77 @@
   ],
   "notes": [
    "Maker product page spec table not readable: www.pecron.com returned HTTP 429 to WebFetch; values come only from the Shopify feed body_html (marketing bullets); every key not listed was not confirmed."
+  ]
+ },
+ {
+  "id": "renogy-powermax-1280wh",
+  "brand": "renogy",
+  "model": "PowerMax 1280Wh DC Portable Power Station",
+  "kind": "station",
+  "makerUrl": "https://www.renogy.com/products/2-in-1-smart-powermax-1280wh-dc-portable-power-station-12v-100ah-lifepo4-battery",
+  "manualUrl": null,
+  "shopify": {
+   "host": "www.renogy.com",
+   "handle": "2-in-1-smart-powermax-1280wh-dc-portable-power-station-12v-100ah-lifepo4-battery",
+   "variant": "PowerMax + MaxHub"
+  },
+  "page": null,
+  "amazonAsin": null,
+  "specs": {
+   "capacityWh": {
+    "v": 1280,
+    "src": "https://www.renogy.com/products/2-in-1-smart-powermax-1280wh-dc-portable-power-station-12v-100ah-lifepo4-battery",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "product title '1280Wh'; title also says 12V 100Ah LiFePO4 battery"
+   },
+   "chemistry": {
+    "v": "LFP",
+    "src": "https://www.renogy.com/products/2-in-1-smart-powermax-1280wh-dc-portable-power-station-12v-100ah-lifepo4-battery",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "product title: '12V 100Ah LiFePO4 Battery'"
+   }
+  },
+  "conflicts": [],
+  "notes": [
+   "DC-only station (12 V). Description empty in feed; page spec table not readable by WebFetch, so other fields left unset."
+  ]
+ },
+ {
+  "id": "renogy-powerstation-2000",
+  "brand": "renogy",
+  "model": "PowerStation 2000",
+  "kind": "station",
+  "makerUrl": "https://www.renogy.com/products/power-station-2000",
+  "manualUrl": null,
+  "shopify": {
+   "host": "www.renogy.com",
+   "handle": "power-station-2000",
+   "variant": "2048Wh"
+  },
+  "page": null,
+  "amazonAsin": null,
+  "specs": {
+   "capacityWh": {
+    "v": 2048,
+    "src": "https://www.renogy.com/products/power-station-2000",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "variant title '2048Wh'; page title 'PowerStation 2000 | 2048Wh Portable Power Station'"
+   },
+   "launchYear": {
+    "v": 2026,
+    "src": "https://www.renogy.com/products/power-station-2000",
+    "pg": null,
+    "at": "2026-12-08",
+    "note": "feed published_at 2026-07-14"
+   }
+  },
+  "conflicts": [],
+  "notes": [
+   "Product description is empty in the feed and the spec table loads by script; WebFetch of the page returned no specs. Everything else left unset.",
+   "Feed model number RPS2024AA-PCS-US."
   ]
  },
  {
