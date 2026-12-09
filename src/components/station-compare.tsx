@@ -6,13 +6,12 @@ import { QuickAnswer } from "@/components/guide-ui";
 import { StoreLink } from "@/components/stations";
 import {
   COMPARE_ROWS, FIT_TEXT, STATIONS_PAGES_UPDATED, device, differences, fmtHours, pageStation, pairsFor, rivalOf,
-  runRow, sourcesFor, stationName, stationPath, type Pair,
+  pickFor, runRow, sourcesFor, specNum, stationName, stationPath, TABLE_DEVICES, type Pair,
 } from "@/lib/stations";
 import type { Station } from "@/data/stations";
 
 export const pairTitle = (a: Station, b: Station) => `${stationName(a)} vs ${stationName(b)}`;
 
-const RUN_DEVICES = ["fridge", "cpap", "sump-half", "space-heater", "well-pump", "window-ac"];
 
 /** Data-built head-to-head page for two models from the station database. */
 export function StationCompare({ pair }: { pair: Pair }) {
@@ -25,6 +24,15 @@ export function StationCompare({ pair }: { pair: Pair }) {
   const bWins = d.filter((x) => x.winner.id === b.id);
   const fmtRow = (x: (typeof d)[number]) => `${x.row.phrase} (${x.row.show(x.winner)} vs ${x.row.show(x.loser)})`;
   const list = (xs: string[]) => (xs.length <= 1 ? xs.join("") : `${xs.slice(0, -1).join(", ")} and ${xs[xs.length - 1]}`);
+  const pickA = pickFor(a, b);
+  const pickB = pickFor(b, a);
+  // Only loads where one starts it and the other can't: elsewhere the run time just follows battery size.
+  const fits = (s: typeof a, id: string) => runRow(s, device(id))?.fit;
+  const splitLoads = TABLE_DEVICES.filter((id) => (fits(a, id) === "runs") !== (fits(b, id) === "runs"));
+  const capA = specNum(a, "capacityWh")!;
+  const capB = specNum(b, "capacityWh")!;
+  const bigger = capA >= capB ? a : b;
+  const capPct = Math.round((Math.max(capA, capB) / Math.min(capA, capB) - 1) * 100);
   const more = [...pairsFor(a.id), ...pairsFor(b.id)].filter((p) => p.slug !== pair.slug).slice(0, 4);
 
   return (
@@ -36,8 +44,10 @@ export function StationCompare({ pair }: { pair: Pair }) {
       </header>
       <Byline path={path} updated={STATIONS_PAGES_UPDATED} article={{ headline: title, description: `${title}: specs side by side from both makers, with estimated run times.` }} />
       <QuickAnswer>
-        {aWins.length > 0 && <p>The {stationName(a)} has {list(aWins.map(fmtRow))}.</p>}
-        {bWins.length > 0 && <p>The {stationName(b)} has {list(bWins.map(fmtRow))}.</p>}
+        {pickA.length > 0 && <p><strong>Pick the {stationName(a)}</strong> for {list(pickA)}.</p>}
+        {pickB.length > 0 && <p><strong>Pick the {stationName(b)}</strong> for {list(pickB)}.</p>}
+        {aWins.length > 0 && <p className="text-sm">The {stationName(a)} has {list(aWins.map(fmtRow))}.</p>}
+        {bWins.length > 0 && <p className="text-sm">The {stationName(b)} has {list(bWins.map(fmtRow))}.</p>}
         <p className="text-sm text-stone-600">
           Same size class and price band at the makers&apos; US stores. Differences under 10% are left out of this summary.
         </p>
@@ -72,18 +82,23 @@ export function StationCompare({ pair }: { pair: Pair }) {
       </Section>
 
       <Section title="Run times in an outage (estimates)">
+        <p className="text-stone-700 mb-3">
+          {capPct > 0 ? `The ${stationName(bigger)} stores ${capPct}% more, so it runs any load that both can start about ${capPct}% longer.` : "Both store the same, so any load both can start runs about as long on either."}
+          {splitLoads.length === 0 && " Both start every load in our 16-device table."}
+        </p>
+        {splitLoads.length > 0 && (
         <div className="overflow-x-auto rounded-xl border border-black/8 bg-surface">
           <table className="w-full text-sm">
-            <caption className="sr-only">Estimated run times</caption>
+            <caption className="sr-only">Loads only one of them starts</caption>
             <thead className="bg-surface-light text-left">
               <tr>
-                <th scope="col" className="p-3 font-semibold">Device</th>
+                <th scope="col" className="p-3 font-semibold">Device only one of them starts</th>
                 <th scope="col" className="p-3 font-semibold">{stationName(a)}</th>
                 <th scope="col" className="p-3 font-semibold">{stationName(b)}</th>
               </tr>
             </thead>
             <tbody>
-              {RUN_DEVICES.map((id) => {
+              {splitLoads.map((id) => {
                 const dev = device(id);
                 return (
                   <tr key={id} className="border-t border-black/6 align-top">
@@ -104,8 +119,9 @@ export function StationCompare({ pair }: { pair: Pair }) {
             </tbody>
           </table>
         </div>
+        )}
         <p className="text-xs text-muted mt-3">
-          Estimates: rated capacity x 0.85 divided by the device&apos;s watts; start-up checked against the stated surge. See the{" "}
+          Estimates: rated capacity x 0.85 divided by the device&apos;s watts; start-up checked against the stated surge. Each model&apos;s page has the full table. See the{" "}
           <Link href="/methodology" className="underline underline-offset-2">methodology</Link>.
         </p>
       </Section>

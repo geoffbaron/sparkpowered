@@ -7,9 +7,9 @@ import { Breadcrumbs, Callout, Disclaimer, RelatedLinks, Section, Sources } from
 import { QuickAnswer } from "@/components/guide-ui";
 import { StoreLink } from "@/components/stations";
 import { DEVICES } from "@/data/stations/devices";
-import { RUN_DEVICE_SLUG, RUN_PAGES, runPage, runPagePath, INTENT_CHECKED } from "@/lib/station-pages";
+import { RUN_DEVICE_SLUG, RUN_PAGES, runPage, runPagePath } from "@/lib/station-pages";
 import {
-  FIT_TEXT, STATIONS_PAGES_UPDATED, device, fitWhy, fmtHours, fmtW, pageStation, pairsFor, rivalOf, runRow, sourcesFor,
+  FIT_TEXT, STATIONS_PAGES_UPDATED, device, fitWhy, fmtHours, fmtW, pageStation, rivalsFor, rivalOf, runRow, sourcesFor,
   specNum, stationName, stationPath,
 } from "@/lib/stations";
 import { pageMetadata } from "@/lib/seo";
@@ -28,16 +28,24 @@ function load(id: string, slug: string) {
   return { p, s, d, r: runRow(s, d)!, noun: RUN_DEVICE_SLUG[p.device].noun };
 }
 
+/** Most searches behind these pages ask "how long", so the title asks it too when they do. */
+const asksHowLong = (queries: string[]) => queries.some((q) => /how long|run ?time|last/i.test(q));
+const tc = (noun: string) => noun.replace(/\b(?!an?\b)\w/g, (c) => c.toUpperCase());
+const headline = (name: string, noun: string, queries: string[]) =>
+  asksHowLong(queries) ? `How Long Will the ${name} Run ${tc(noun)}?` : `Can the ${name} Run ${tc(noun)}?`;
+/** Use the word people typed: "fridge" if that is what the searches say. */
+const searchNoun = (noun: string, queries: string[]) => (noun === "a refrigerator" && queries.some((q) => /fridge/i.test(q)) ? "a fridge" : noun);
+
 const answer = (fit: string) => (fit === "runs" ? "Yes" : fit === "too-big" ? "No" : "Probably not reliably");
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id, device: slug } = await params;
   const x = load(id, slug);
   if (!x) return {};
-  const { s, r, noun } = x;
+  const { s, r, noun, p } = x;
   return pageMetadata({
-    title: `Can the ${stationName(s)} Run ${noun.replace(/^a /, "a ").replace(/^./, (c) => c.toUpperCase())}?`,
-    description: `${answer(r.fit)}. ${r.fit === "too-big" ? "" : `Estimated ${fmtHours(r.hours)}: ${r.working}. `}Start-up checked against ${stationName(s)}'s stated surge, working shown.`,
+    title: headline(stationName(s), noun, p.queries),
+    description: `${answer(r.fit)}. ${r.fit === "too-big" ? "" : `About ${fmtHours(r.hours)} on ${searchNoun(noun, p.queries)} (estimate): ${r.working}. `}Start-up checked against the ${stationName(s)}'s stated surge, working shown.`,
     path: runPagePath(s.id, x.p.device),
     type: "article",
   });
@@ -50,10 +58,10 @@ export default async function RunPage({ params }: Props) {
   const { p, s, d, r, noun } = x;
   const name = stationName(s);
   const path = runPagePath(s.id, p.device);
-  const title = `Can the ${name} run ${noun}?`;
+  const title = asksHowLong(p.queries) ? `How long will the ${name} run ${noun}?` : `Can the ${name} run ${noun}?`;
   // Related devices people compare against: the other sizes of the same kind of load.
   const family = DEVICES.filter((o) => o.id !== d.id && o.id.split("-")[0] === d.id.split("-")[0]);
-  const rivals = pairsFor(s.id).map((pp) => pageStation(rivalOf(pp, s.id))!).map((o) => ({ o, rr: runRow(o, d)! })).sort((a, b) => b.rr.hours - a.rr.hours);
+  const rivals = rivalsFor(s.id).map((pp) => pageStation(rivalOf(pp, s.id))!).map((o) => ({ o, rr: runRow(o, d)! })).sort((a, b) => b.rr.hours - a.rr.hours);
   const cap = specNum(s, "capacityWh")!;
 
   return (
@@ -68,7 +76,7 @@ export default async function RunPage({ params }: Props) {
           <strong>{answer(r.fit)}.</strong>{" "}
           {r.fit === "too-big"
             ? `${d.label} needs ${fmtW(d.runW)} running and the ${name} puts out ${fmtW(specNum(s, "acContinuousW")!)} continuous.`
-            : `Estimated run time: ${fmtHours(r.hours)}. ${fitWhy(s, d, r.fit).replace(/^./, (c) => c.toUpperCase())}.`}
+            : `About ${fmtHours(r.hours)}. ${fitWhy(s, d, r.fit).replace(/^./, (c) => c.toUpperCase())}.`}
         </p>
         <p className="text-sm text-stone-600">This is an estimate from the maker&apos;s stated figures, not a measurement. The working is below.</p>
       </QuickAnswer>
@@ -115,7 +123,7 @@ export default async function RunPage({ params }: Props) {
         <AffiliateDisclosure className="mb-4" />
         <p><StoreLink s={s} />.</p>
       </Section>
-      <p className="text-xs text-muted mt-6">Page built because people search for it: {p.queries.map((q) => `"${q}"`).join(", ")} (Google suggestions, checked {INTENT_CHECKED}).</p>
+      {/* Built because people search for it: see p.queries (Google suggestions, checked INTENT_CHECKED). */}
       <Disclaimer>Run times are estimates from stated figures. I haven&apos;t tested this unit with this device.</Disclaimer>
       <RelatedLinks
         links={[

@@ -167,8 +167,8 @@ export default function MethodologyPage() {
           </li>
           <li>
             <strong>Comparisons</strong> pair only models of the same size (within 25% capacity) and price band (within 30% at the makers&apos; US stores), and only where at
-            least three specs differ by 10% or more. <strong>Best lists</strong> are ranked by the one method written on each list. <strong>&quot;Will it run&quot;</strong> and
-            <strong> alternatives</strong> pages exist only where Google&apos;s search suggestions show people asking for them; each page names the searches.
+            least three specs differ by 10% or more. A head-to-head page exists only where Google&apos;s search suggestions show people comparing those two models. <strong>Best lists</strong> are ranked by the one method written on each list. <strong>&quot;Will it run&quot;</strong> and
+            <strong> alternatives</strong> pages exist only where Google&apos;s search suggestions show people asking for them.
           </li>
           <li>
             <strong>Prices.</strong> We read makers&apos; prices to group models into price bands, but we don&apos;t show them; they change too often. I haven&apos;t tested these units myself.

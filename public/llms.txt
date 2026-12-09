@@ -34,8 +34,8 @@ Audience: US homeowners and renters planning for power outages.
 - [Power stations](https://sparkpowered.com/power-stations): Portable power stations and home backup batteries from 14 brands (EcoFlow, BLUETTI, Jackery, Anker SOLIX, Goal Zero, DJI, PECRON, OUPES, VTOMAN, ALLPOWERS, Growatt, Renogy, FOSSiBOT, Zendure) by size. Each model page lists every spec with the maker's page or manual (page number) and the date read, estimated run times for 16 outage loads (rated capacity x 0.85 / watts, working shown), a start-up check against the stated surge, where the maker's own figures disagree, and same-size rivals. No prices; not hands-on tested.
 - [Run time calculator](https://sparkpowered.com/power-stations/runtime-calculator): Pick a model or type a capacity, add devices (or your own watts), get hours with the working and the start-up check.
 - [Power station finder](https://sparkpowered.com/power-stations/finder): What it must run, for how long, what you can lift, 240 V or not; returns the three smallest models that do it.
-- [Best lists](https://sparkpowered.com/best): Ranked from the data by one written method each (CPAP nights, fridge hours, sump and well pump starts, 240 V, lightest 1 and 2 kWh, fastest charging, UPS switchover, warranty, solar input). Brands that don't pay us are ranked the same way.
-- Same-size comparisons at https://sparkpowered.com/compare/<model>-vs-<model>: only pairs within 25% capacity and 30% maker price, with at least three specs 10% apart.
+- [Best lists](https://sparkpowered.com/best): Ranked from the data by one written method each (CPAP nights, sump pump starts, space heater hours, Starlink, home backup, 240 V, lightest 1 and 2 kWh, fastest charging, UPS switchover, warranty, solar input). Brands that don't pay us are ranked the same way.
+- Same-size comparisons at https://sparkpowered.com/compare/<model>-vs-<model>: only pairs within 25% capacity and 30% maker price, with at least three specs 10% apart, that people search head to head.
 
 ## Comparisons (makers' published specs; no prices; some affiliate links)
 

@@ -7,6 +7,8 @@ const TOOLS = [
   { href: "/home-backup/hookup-picker", label: "Hookup picker" },
   { href: "/battery-calculator", label: "Home battery sizer" },
   { href: "/generator-runtime-calculator", label: "Generator runtime" },
+  { href: "/power-stations/finder", label: "Power station finder" },
+  { href: "/power-stations/runtime-calculator", label: "Run time calculator" },
 ];
 
 const GUIDES = [
@@ -16,6 +18,8 @@ const GUIDES = [
   { href: "/home-backup/pellet-stove", label: "Power station for a pellet stove" },
   { href: "/power-station-for-refrigerator", label: "Power station for a fridge" },
   { href: "/ev-charger-tripping-gfci", label: "EV charger tripping GFCI" },
+  { href: "/power-stations", label: "Every power station, by size" },
+  { href: "/best", label: "Best lists" },
   { href: "/compare", label: "Comparisons" },
   { href: "/states", label: "Electricity and rebates by state" },
   { href: "/questions/home-batteries-backup", label: "Questions answered" },

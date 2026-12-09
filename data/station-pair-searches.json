@@ -1,0 +1,280 @@
+{
+ "allpowers-p1800 vs allpowers-r1500": [
+  "allpowers p1800 vs r1500"
+ ],
+ "allpowers-r1500 vs bluetti-ac180": [
+  "allpowers r1500 vs bluetti ac180"
+ ],
+ "allpowers-r1500 vs bluetti-elite-100-v2": [
+  "allpowers r1500 vs bluetti elite 100 v2"
+ ],
+ "allpowers-r1500 vs ecoflow-delta-3": [
+  "allpowers r1500 vs ecoflow delta 3"
+ ],
+ "anker-solix-c1000-gen2 vs bluetti-elite-100-v2": [
+  "anker solix c1000 gen 2 vs bluetti elite 100 v2",
+  "bluetti elite 100 v2 vs anker solix c1000 gen 2"
+ ],
+ "anker-solix-c1000-gen2 vs dji-power-1000-v2": [
+  "dji power 1000 v2 vs anker solix c1000 gen 2",
+  "dji power 1000 v2 vs anker c1000 gen 2"
+ ],
+ "anker-solix-c1000-gen2 vs ecoflow-delta-3": [
+  "anker solix c1000 gen 2 vs ecoflow delta 3",
+  "ecoflow delta 3 vs anker solix c1000 gen 2"
+ ],
+ "anker-solix-c1000-gen2 vs ecoflow-delta-3-plus": [
+  "anker solix c1000 gen 2 vs ecoflow delta 3 plus",
+  "ecoflow delta 3 plus vs anker solix c1000 gen 2"
+ ],
+ "anker-solix-c1000-gen2 vs jackery-explorer-1000-v2": [
+  "anker solix c1000 gen 2 vs jackery explorer 1000 v2",
+  "jackery explorer 1000 v2 vs anker solix c1000 gen 2"
+ ],
+ "anker-solix-c2000-gen2 vs anker-solix-s2000": [
+  "anker solix s2000 vs c2000 gen 2",
+  "anker solix c2000 gen 2 vs s2000"
+ ],
+ "anker-solix-c2000-gen2 vs bluetti-elite-200-v2": [
+  "anker solix c2000 gen 2 vs bluetti elite 200 v2",
+  "bluetti elite 200 v2 vs anker solix c2000 gen 2"
+ ],
+ "anker-solix-c2000-gen2 vs ecoflow-delta-2-max": [
+  "ecoflow delta 2 max vs anker solix c2000 gen 2"
+ ],
+ "anker-solix-c2000-gen2 vs ecoflow-delta-3-max-plus": [
+  "anker solix c2000 gen 2 vs ecoflow delta 3 max plus",
+  "ecoflow delta 3 max plus vs anker c2000 gen 2"
+ ],
+ "anker-solix-c2000-gen2 vs jackery-explorer-2000-v2": [
+  "anker solix c2000 gen 2 vs jackery 2000 v2",
+  "jackery explorer 2000 v2 vs anker solix c2000 gen 2"
+ ],
+ "anker-solix-f3000 vs bluetti-apex-300": [
+  "anker solix f3000 vs bluetti apex 300",
+  "bluetti apex 300 vs anker f3000"
+ ],
+ "anker-solix-f3000 vs bluetti-elite-400": [
+  "bluetti elite 400 vs anker f3000",
+  "bluetti elite 400 vs anker solix f3000"
+ ],
+ "anker-solix-f3000 vs ecoflow-delta-3-ultra-plus": [
+  "anker solix f3000 vs ecoflow delta 3 ultra plus",
+  "ecoflow delta 3 ultra plus vs anker solix f3000"
+ ],
+ "anker-solix-f3000 vs jackery-homepower-3600-plus": [
+  "jackery homepower 3600 plus vs anker solix f3000"
+ ],
+ "anker-solix-f3800-plus vs ecoflow-delta-pro-3": [
+  "anker solix f3800 plus vs ecoflow delta pro 3",
+  "ecoflow delta pro 3 vs anker solix f3800 plus"
+ ],
+ "anker-solix-s2000 vs bluetti-elite-200-v2": [
+  "anker solix s2000 vs bluetti elite 200 v2",
+  "bluetti elite 200 v2 vs anker solix s2000",
+  "bluetti elite 200 v2 vs anker s2000"
+ ],
+ "anker-solix-s2000 vs dji-power-2000": [
+  "dji power 2000 vs anker solix s2000",
+  "dji power 2000 vs anker s2000"
+ ],
+ "anker-solix-s2000 vs ecoflow-delta-2-max": [
+  "ecoflow delta 2 max vs anker solix s2000"
+ ],
+ "anker-solix-s2000 vs ecoflow-delta-3-max": [
+  "anker solix s2000 vs ecoflow delta 3 max",
+  "ecoflow delta 3 max vs anker solix s2000"
+ ],
+ "anker-solix-s2000 vs jackery-homepower-2000-plus-v2": [
+  "jackery homepower 2000 plus v2 vs anker solix s2000"
+ ],
+ "anker-solix-s5000 vs ecoflow-delta-pro-3": [
+  "anker solix s5000 vs ecoflow delta pro 3"
+ ],
+ "anker-solix-s5000 vs jackery-explorer-5000-plus": [
+  "jackery explorer 5000 plus vs anker solix s5000"
+ ],
+ "bluetti-ac180 vs bluetti-elite-100-v2": [
+  "bluetti elite 100 v2 vs ac180",
+  "bluetti ac180 vs elite 100 v2"
+ ],
+ "bluetti-ac180 vs ecoflow-delta-3": [
+  "bluetti ac180 vs ecoflow delta 3"
+ ],
+ "bluetti-ac180 vs ecoflow-delta-3-classic": [
+  "bluetti ac180 vs ecoflow delta 3 classic"
+ ],
+ "bluetti-ac180 vs oupes-mega-1": [
+  "oupes mega 1 vs bluetti ac180"
+ ],
+ "bluetti-ac200l vs jackery-explorer-2000-v2": [
+  "bluetti ac200l vs jackery 2000 v2"
+ ],
+ "bluetti-ac70p vs bluetti-elite-100-mini": [
+  "bluetti elite 100 mini vs ac70p"
+ ],
+ "bluetti-ac70p vs ecoflow-delta-3": [
+  "bluetti ac70p vs ecoflow delta 3"
+ ],
+ "bluetti-apex-200 vs bluetti-elite-200-v2": [
+  "bluetti elite 200 v2 vs apex 200",
+  "bluetti apex 200 vs elite 200 v2"
+ ],
+ "bluetti-apex-200 vs bluetti-elite-300": [
+  "bluetti apex 200 vs elite 300",
+  "bluetti elite 300 vs apex 200",
+  "bluetti elite 300 vs 200"
+ ],
+ "bluetti-apex-200 vs ecoflow-delta-2-max": [
+  "bluetti apex 200 vs ecoflow delta 2 max",
+  "ecoflow delta 2 max vs bluetti apex 200"
+ ],
+ "bluetti-apex-200 vs ecoflow-delta-3-max-plus": [
+  "ecoflow delta 3 max plus vs bluetti apex 200"
+ ],
+ "bluetti-apex-300 vs ecoflow-delta-3-ultra-plus": [
+  "bluetti apex 300 vs ecoflow delta 3 ultra plus",
+  "ecoflow delta 3 ultra plus vs bluetti apex 300"
+ ],
+ "bluetti-elite-100-mini vs bluetti-elite-100-v2": [
+  "bluetti elite 100 mini vs elite 100 v2",
+  "bluetti elite 100 v2 vs elite 100 mini"
+ ],
+ "bluetti-elite-100-mini vs ecoflow-delta-3-classic": [
+  "bluetti elite 100 mini vs ecoflow delta 3 classic"
+ ],
+ "bluetti-elite-100-v2 vs dji-power-1000-v2": [
+  "dji power 1000 v2 vs bluetti elite 100 v2"
+ ],
+ "bluetti-elite-100-v2 vs ecoflow-delta-3-classic": [
+  "bluetti elite 100 v2 vs ecoflow delta 3 classic",
+  "ecoflow delta 3 classic vs bluetti elite 100 v2"
+ ],
+ "bluetti-elite-100-v2 vs jackery-explorer-1000-v2": [
+  "bluetti elite 100 v2 vs jackery explorer 1000 v2",
+  "jackery explorer 1000 v2 vs bluetti elite 100 v2"
+ ],
+ "bluetti-elite-100-v2 vs oupes-mega-1": [
+  "oupes mega 1 vs bluetti elite 100 v2"
+ ],
+ "bluetti-elite-200-v2 vs ecoflow-delta-3-max": [
+  "bluetti elite 200 v2 vs ecoflow delta 3 max",
+  "ecoflow delta 3 max vs bluetti elite 200 v2"
+ ],
+ "bluetti-elite-200-v2 vs jackery-explorer-2000-v2": [
+  "bluetti elite 200 v2 vs jackery explorer 2000 v2",
+  "bluetti elite 200 v2 vs jackery 2000 v2",
+  "jackery explorer 2000 v2 vs bluetti elite 200 v2"
+ ],
+ "bluetti-elite-30-mini vs bluetti-elite-30-v2": [
+  "bluetti elite 30 mini vs elite 30 v2",
+  "bluetti elite 30 v2 vs elite 30 mini"
+ ],
+ "bluetti-elite-30-v2 vs jackery-explorer-300-v2": [
+  "jackery explorer 300 vs bluetti elite 30 v2"
+ ],
+ "bluetti-elite-300 vs ecoflow-delta-3-ultra": [
+  "ecoflow delta 3 ultra vs bluetti elite 300"
+ ],
+ "bluetti-elite-300 vs ecoflow-delta-3-ultra-plus": [
+  "ecoflow delta 3 ultra plus vs bluetti elite 300"
+ ],
+ "bluetti-elite-300 vs ecoflow-delta-3000-gen4": [
+  "ecoflow delta 3000 gen4 vs bluetti elite 300"
+ ],
+ "bluetti-elite-400 vs jackery-homepower-3600-plus": [
+  "bluetti elite 400 vs jackery 3600 plus",
+  "jackery homepower 3600 plus vs bluetti elite 400"
+ ],
+ "dji-power-1000-v2 vs ecoflow-delta-3": [
+  "dji power 1000 v2 vs ecoflow delta 3"
+ ],
+ "dji-power-1000-v2 vs ecoflow-delta-3-plus": [
+  "dji power 1000 v2 vs ecoflow delta 3 plus"
+ ],
+ "dji-power-2000 vs ecoflow-delta-2-max": [
+  "dji power 2000 vs ecoflow delta 2 max"
+ ],
+ "ecoflow-delta-2-max vs ecoflow-delta-3-max": [
+  "ecoflow delta 2 max vs delta 3 max",
+  "ecoflow delta 3 max vs delta 2 max"
+ ],
+ "ecoflow-delta-2-max vs ecoflow-delta-3-max-plus": [
+  "ecoflow delta 2 max vs delta 3 max plus",
+  "ecoflow delta 3 max plus vs delta 2 max"
+ ],
+ "ecoflow-delta-2-max vs jackery-explorer-2000-v2": [
+  "jackery explorer 2000 v2 vs ecoflow delta 2 max"
+ ],
+ "ecoflow-delta-3-classic vs jackery-explorer-1000-v2": [
+  "jackery explorer 1000 v2 vs ecoflow delta 3 classic"
+ ],
+ "ecoflow-delta-3-classic vs oupes-mega-1-lite": [
+  "oupes mega 1 lite vs ecoflow delta 3 classic"
+ ],
+ "ecoflow-delta-3-classic vs pecron-e1000lfp": [
+  "pecron e1000lfp vs ecoflow delta 3 classic"
+ ],
+ "ecoflow-delta-3-max-plus vs jackery-explorer-2000-v2": [
+  "jackery explorer 2000 v2 vs ecoflow delta 3 max plus"
+ ],
+ "ecoflow-delta-3-max vs jackery-explorer-2000-v2": [
+  "ecoflow delta 3 max vs jackery 2000 v2",
+  "jackery explorer 2000 v2 vs ecoflow delta 3 max"
+ ],
+ "ecoflow-delta-3-ultra-plus vs ecoflow-delta-3800-gen4": [
+  "ecoflow delta 3 ultra plus vs delta 3800 gen4",
+  "ecoflow delta 3800 gen4 vs delta 3 ultra plus"
+ ],
+ "ecoflow-delta-3 vs jackery-explorer-1000-v2": [
+  "jackery explorer 1000 v2 vs ecoflow delta 3"
+ ],
+ "ecoflow-delta-3 vs oupes-mega-1": [
+  "oupes mega 1 vs ecoflow delta 3"
+ ],
+ "ecoflow-delta-pro-3 vs ecoflow-titan-5000": [
+  "ecoflow titan 5000 vs delta pro 3"
+ ],
+ "ecoflow-delta-pro-3 vs jackery-explorer-5000-plus": [
+  "ecoflow delta pro 3 vs jackery 5000 plus",
+  "jackery explorer 5000 plus vs ecoflow delta pro 3"
+ ],
+ "ecoflow-delta-pro-3 vs pecron-f5000lfp": [
+  "pecron f5000lfp vs ecoflow delta pro 3"
+ ],
+ "ecoflow-delta-pro-ultra vs ecoflow-titan-5000-plus": [
+  "ecoflow titan 5000 plus vs delta pro ultra",
+  "ecoflow titan 5000 vs delta pro ultra"
+ ],
+ "ecoflow-delta-pro-ultra vs jackery-explorer-5000-plus": [
+  "ecoflow delta pro ultra vs jackery 5000 plus",
+  "jackery explorer 5000 plus vs ecoflow delta pro ultra"
+ ],
+ "fossibot-f2400 vs pecron-e2400lfp": [
+  "pecron e2400lfp vs fossibot f2400"
+ ],
+ "fossibot-f3600-pro vs pecron-e3600lfp": [
+  "fossibot f3600 pro vs pecron e3600lfp"
+ ],
+ "jackery-explorer-1000-v2 vs oupes-mega-1": [
+  "oupes mega 1 vs jackery explorer 1000 v2"
+ ],
+ "jackery-explorer-1500-ultra vs jackery-explorer-1500-v2": [
+  "jackery explorer 1500 v2 vs 1500 ultra"
+ ],
+ "jackery-homepower-3600-plus vs jackery-homepower-3600-pro-max": [
+  "jackery homepower 3600 plus vs homepower 3600 pro max",
+  "jackery homepower 3600 pro max vs 3600 plus"
+ ],
+ "oupes-mega-1 vs pecron-e1000lfp": [
+  "pecron e1000lfp vs oupes mega 1"
+ ],
+ "pecron-e1000lfp vs pecron-f1000lfp": [
+  "pecron f1000lfp vs e1000lfp",
+  "pecron e1000lfp vs f1000lfp"
+ ],
+ "pecron-e3600lfp vs pecron-f3000lfp": [
+  "pecron e3600lfp vs f3000lfp",
+  "pecron f3000lfp vs e3600lfp"
+ ]
+}

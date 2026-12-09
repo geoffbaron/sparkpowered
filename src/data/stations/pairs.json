@@ -1,7 +1,325 @@
 {
- "rule": "same size (<=1.25x capacity), same price band (<=1.3x maker price), >=3 specs differ by >=10%, <=8 per model",
- "made": "2026-12-08",
+ "rule": "rivals: same size (<=1.25x capacity), same price band (<=1.3x maker price), >=3 specs differ by >=10%, <=8 per model. pairs: rivals also searched head to head in Google suggestions (data/station-search-suggestions-2026-12-08.json)",
+ "made": "2026-12-09",
  "pairs": [
+  [
+   "allpowers-p1800",
+   "allpowers-r1500"
+  ],
+  [
+   "allpowers-r1500",
+   "bluetti-ac180"
+  ],
+  [
+   "allpowers-r1500",
+   "bluetti-elite-100-v2"
+  ],
+  [
+   "allpowers-r1500",
+   "ecoflow-delta-3"
+  ],
+  [
+   "anker-solix-c1000-gen2",
+   "bluetti-elite-100-v2"
+  ],
+  [
+   "anker-solix-c1000-gen2",
+   "dji-power-1000-v2"
+  ],
+  [
+   "anker-solix-c1000-gen2",
+   "ecoflow-delta-3"
+  ],
+  [
+   "anker-solix-c1000-gen2",
+   "ecoflow-delta-3-plus"
+  ],
+  [
+   "anker-solix-c1000-gen2",
+   "jackery-explorer-1000-v2"
+  ],
+  [
+   "anker-solix-c2000-gen2",
+   "anker-solix-s2000"
+  ],
+  [
+   "anker-solix-c2000-gen2",
+   "bluetti-elite-200-v2"
+  ],
+  [
+   "anker-solix-c2000-gen2",
+   "ecoflow-delta-2-max"
+  ],
+  [
+   "anker-solix-c2000-gen2",
+   "ecoflow-delta-3-max-plus"
+  ],
+  [
+   "anker-solix-c2000-gen2",
+   "jackery-explorer-2000-v2"
+  ],
+  [
+   "anker-solix-f3000",
+   "bluetti-apex-300"
+  ],
+  [
+   "anker-solix-f3000",
+   "bluetti-elite-400"
+  ],
+  [
+   "anker-solix-f3000",
+   "ecoflow-delta-3-ultra-plus"
+  ],
+  [
+   "anker-solix-f3000",
+   "jackery-homepower-3600-plus"
+  ],
+  [
+   "anker-solix-f3800-plus",
+   "ecoflow-delta-pro-3"
+  ],
+  [
+   "anker-solix-s2000",
+   "bluetti-elite-200-v2"
+  ],
+  [
+   "anker-solix-s2000",
+   "dji-power-2000"
+  ],
+  [
+   "anker-solix-s2000",
+   "ecoflow-delta-2-max"
+  ],
+  [
+   "anker-solix-s2000",
+   "ecoflow-delta-3-max"
+  ],
+  [
+   "anker-solix-s2000",
+   "jackery-homepower-2000-plus-v2"
+  ],
+  [
+   "anker-solix-s5000",
+   "ecoflow-delta-pro-3"
+  ],
+  [
+   "anker-solix-s5000",
+   "jackery-explorer-5000-plus"
+  ],
+  [
+   "bluetti-ac180",
+   "bluetti-elite-100-v2"
+  ],
+  [
+   "bluetti-ac180",
+   "ecoflow-delta-3"
+  ],
+  [
+   "bluetti-ac180",
+   "ecoflow-delta-3-classic"
+  ],
+  [
+   "bluetti-ac180",
+   "oupes-mega-1"
+  ],
+  [
+   "bluetti-ac200l",
+   "jackery-explorer-2000-v2"
+  ],
+  [
+   "bluetti-ac70p",
+   "bluetti-elite-100-mini"
+  ],
+  [
+   "bluetti-ac70p",
+   "ecoflow-delta-3"
+  ],
+  [
+   "bluetti-apex-200",
+   "bluetti-elite-200-v2"
+  ],
+  [
+   "bluetti-apex-200",
+   "bluetti-elite-300"
+  ],
+  [
+   "bluetti-apex-200",
+   "ecoflow-delta-2-max"
+  ],
+  [
+   "bluetti-apex-200",
+   "ecoflow-delta-3-max-plus"
+  ],
+  [
+   "bluetti-apex-300",
+   "ecoflow-delta-3-ultra-plus"
+  ],
+  [
+   "bluetti-elite-100-mini",
+   "bluetti-elite-100-v2"
+  ],
+  [
+   "bluetti-elite-100-mini",
+   "ecoflow-delta-3-classic"
+  ],
+  [
+   "bluetti-elite-100-v2",
+   "dji-power-1000-v2"
+  ],
+  [
+   "bluetti-elite-100-v2",
+   "ecoflow-delta-3-classic"
+  ],
+  [
+   "bluetti-elite-100-v2",
+   "jackery-explorer-1000-v2"
+  ],
+  [
+   "bluetti-elite-100-v2",
+   "oupes-mega-1"
+  ],
+  [
+   "bluetti-elite-200-v2",
+   "ecoflow-delta-3-max"
+  ],
+  [
+   "bluetti-elite-200-v2",
+   "jackery-explorer-2000-v2"
+  ],
+  [
+   "bluetti-elite-30-mini",
+   "bluetti-elite-30-v2"
+  ],
+  [
+   "bluetti-elite-30-v2",
+   "jackery-explorer-300-v2"
+  ],
+  [
+   "bluetti-elite-300",
+   "ecoflow-delta-3-ultra"
+  ],
+  [
+   "bluetti-elite-300",
+   "ecoflow-delta-3-ultra-plus"
+  ],
+  [
+   "bluetti-elite-300",
+   "ecoflow-delta-3000-gen4"
+  ],
+  [
+   "bluetti-elite-400",
+   "jackery-homepower-3600-plus"
+  ],
+  [
+   "dji-power-1000-v2",
+   "ecoflow-delta-3"
+  ],
+  [
+   "dji-power-1000-v2",
+   "ecoflow-delta-3-plus"
+  ],
+  [
+   "dji-power-2000",
+   "ecoflow-delta-2-max"
+  ],
+  [
+   "ecoflow-delta-2-max",
+   "ecoflow-delta-3-max"
+  ],
+  [
+   "ecoflow-delta-2-max",
+   "ecoflow-delta-3-max-plus"
+  ],
+  [
+   "ecoflow-delta-2-max",
+   "jackery-explorer-2000-v2"
+  ],
+  [
+   "ecoflow-delta-3-classic",
+   "jackery-explorer-1000-v2"
+  ],
+  [
+   "ecoflow-delta-3-classic",
+   "oupes-mega-1-lite"
+  ],
+  [
+   "ecoflow-delta-3-classic",
+   "pecron-e1000lfp"
+  ],
+  [
+   "ecoflow-delta-3-max-plus",
+   "jackery-explorer-2000-v2"
+  ],
+  [
+   "ecoflow-delta-3-max",
+   "jackery-explorer-2000-v2"
+  ],
+  [
+   "ecoflow-delta-3-ultra-plus",
+   "ecoflow-delta-3800-gen4"
+  ],
+  [
+   "ecoflow-delta-3",
+   "jackery-explorer-1000-v2"
+  ],
+  [
+   "ecoflow-delta-3",
+   "oupes-mega-1"
+  ],
+  [
+   "ecoflow-delta-pro-3",
+   "ecoflow-titan-5000"
+  ],
+  [
+   "ecoflow-delta-pro-3",
+   "jackery-explorer-5000-plus"
+  ],
+  [
+   "ecoflow-delta-pro-3",
+   "pecron-f5000lfp"
+  ],
+  [
+   "ecoflow-delta-pro-ultra",
+   "ecoflow-titan-5000-plus"
+  ],
+  [
+   "ecoflow-delta-pro-ultra",
+   "jackery-explorer-5000-plus"
+  ],
+  [
+   "fossibot-f2400",
+   "pecron-e2400lfp"
+  ],
+  [
+   "fossibot-f3600-pro",
+   "pecron-e3600lfp"
+  ],
+  [
+   "jackery-explorer-1000-v2",
+   "oupes-mega-1"
+  ],
+  [
+   "jackery-explorer-1500-ultra",
+   "jackery-explorer-1500-v2"
+  ],
+  [
+   "jackery-homepower-3600-plus",
+   "jackery-homepower-3600-pro-max"
+  ],
+  [
+   "oupes-mega-1",
+   "pecron-e1000lfp"
+  ],
+  [
+   "pecron-e1000lfp",
+   "pecron-f1000lfp"
+  ],
+  [
+   "pecron-e3600lfp",
+   "pecron-f3000lfp"
+  ]
+ ],
+ "rivals": [
   [
    "allpowers-p1800",
    "allpowers-r1500"
@@ -9,10 +327,6 @@
   [
    "allpowers-p1800",
    "allpowers-r1500-lite"
-  ],
-  [
-   "allpowers-p1800",
-   "bluetti-ac180"
   ],
   [
    "allpowers-p1800",
@@ -33,10 +347,6 @@
   [
    "allpowers-p1800",
    "pecron-f1000lfp"
-  ],
-  [
-   "allpowers-r1500-lite",
-   "bluetti-ac70p"
   ],
   [
    "allpowers-r1500-lite",
@@ -72,11 +382,11 @@
   ],
   [
    "allpowers-r1500",
-   "jackery-homepower-1000-v2"
+   "oupes-mega-1"
   ],
   [
    "allpowers-r1500",
-   "oupes-mega-1"
+   "oupes-mega-1-lite"
   ],
   [
    "allpowers-r1500",
@@ -196,6 +506,10 @@
   ],
   [
    "anker-solix-c1000-gen2",
+   "bluetti-elite-100-v2"
+  ],
+  [
+   "anker-solix-c1000-gen2",
    "bluetti-pioneer-na"
   ],
   [
@@ -216,7 +530,15 @@
   ],
   [
    "anker-solix-c1000-gen2",
+   "jackery-explorer-1000-v2"
+  ],
+  [
+   "anker-solix-c1000-gen2",
    "jackery-homepower-1000-plus-v2"
+  ],
+  [
+   "anker-solix-c2000-gen2",
+   "anker-solix-s2000"
   ],
   [
    "anker-solix-c2000-gen2",
@@ -225,10 +547,6 @@
   [
    "anker-solix-c2000-gen2",
    "bluetti-elite-200-v2"
-  ],
-  [
-   "anker-solix-c2000-gen2",
-   "bluetti-premium-200-v2"
   ],
   [
    "anker-solix-c2000-gen2",
@@ -257,6 +575,10 @@
   [
    "anker-solix-f3000",
    "bluetti-apex-300"
+  ],
+  [
+   "anker-solix-f3000",
+   "bluetti-elite-400"
   ],
   [
    "anker-solix-f3000",
@@ -296,6 +618,10 @@
   ],
   [
    "anker-solix-s2000",
+   "dji-power-2000"
+  ],
+  [
+   "anker-solix-s2000",
    "ecoflow-delta-2-max"
   ],
   [
@@ -304,19 +630,11 @@
   ],
   [
    "anker-solix-s2000",
-   "ecoflow-delta-3-max-plus"
-  ],
-  [
-   "anker-solix-s2000",
    "jackery-explorer-2000-v2"
   ],
   [
    "anker-solix-s2000",
    "jackery-homepower-2000-plus-v2"
-  ],
-  [
-   "anker-solix-s2000",
-   "renogy-powerstation-2000"
   ],
   [
    "anker-solix-s5000",
@@ -337,6 +655,10 @@
   [
    "bluetti-ac180",
    "bluetti-elite-100-v2"
+  ],
+  [
+   "bluetti-ac180",
+   "ecoflow-delta-3"
   ],
   [
    "bluetti-ac180",
@@ -376,6 +698,10 @@
   ],
   [
    "bluetti-ac70p",
+   "bluetti-elite-100-mini"
+  ],
+  [
+   "bluetti-ac70p",
    "ecoflow-delta-3"
   ],
   [
@@ -400,11 +726,15 @@
   ],
   [
    "bluetti-apex-200",
+   "bluetti-elite-200-v2"
+  ],
+  [
+   "bluetti-apex-200",
    "bluetti-elite-300"
   ],
   [
    "bluetti-apex-200",
-   "dji-power-2000"
+   "ecoflow-delta-2-max"
   ],
   [
    "bluetti-apex-200",
@@ -419,16 +749,16 @@
    "jackery-homepower-2000-plus-v2"
   ],
   [
-   "bluetti-apex-200",
-   "vtoman-flashspeed-pro-3600"
-  ],
-  [
    "bluetti-apex-300",
    "ecoflow-delta-3-ultra"
   ],
   [
    "bluetti-apex-300",
    "ecoflow-delta-3-ultra-plus"
+  ],
+  [
+   "bluetti-elite-100-mini",
+   "bluetti-elite-100-v2"
   ],
   [
    "bluetti-elite-100-mini",
@@ -440,19 +770,11 @@
   ],
   [
    "bluetti-elite-100-mini",
-   "oupes-mega-1"
-  ],
-  [
-   "bluetti-elite-100-mini",
    "oupes-mega-1-lite"
   ],
   [
    "bluetti-elite-100-mini",
    "pecron-e1000lfp"
-  ],
-  [
-   "bluetti-elite-100-mini",
-   "pecron-f1000lfp"
   ],
   [
    "bluetti-elite-100-v2",
@@ -468,15 +790,7 @@
   ],
   [
    "bluetti-elite-100-v2",
-   "jackery-homepower-1000-v2"
-  ],
-  [
-   "bluetti-elite-100-v2",
    "oupes-mega-1"
-  ],
-  [
-   "bluetti-elite-100-v2",
-   "oupes-mega-1-lite"
   ],
   [
    "bluetti-elite-200-v2",
@@ -552,10 +866,6 @@
   ],
   [
    "bluetti-elite-400",
-   "ecoflow-delta-3-ultra"
-  ],
-  [
-   "bluetti-elite-400",
    "ecoflow-delta-3-ultra-plus"
   ],
   [
@@ -581,6 +891,10 @@
   [
    "bluetti-pioneer-na",
    "bluetti-premium-100-v2"
+  ],
+  [
+   "bluetti-pioneer-na",
+   "dji-power-1000-v2"
   ],
   [
    "bluetti-pioneer-na",
@@ -620,15 +934,15 @@
   ],
   [
    "dji-power-1000-v2",
-   "jackery-explorer-1000-v2"
-  ],
-  [
-   "dji-power-1000-v2",
    "jackery-homepower-1000-plus-v2"
   ],
   [
    "dji-power-1000-v2",
    "jackery-homepower-1000-v2"
+  ],
+  [
+   "dji-power-2000",
+   "ecoflow-delta-2-max"
   ],
   [
    "dji-power-2000",
@@ -649,14 +963,6 @@
   [
    "ecoflow-delta-2-max",
    "jackery-explorer-2000-v2"
-  ],
-  [
-   "ecoflow-delta-2-max",
-   "jackery-homepower-2000-plus-v2"
-  ],
-  [
-   "ecoflow-delta-2-max",
-   "renogy-powerstation-2000"
   ],
   [
    "ecoflow-delta-3-classic",
@@ -716,6 +1022,10 @@
   ],
   [
    "ecoflow-delta-3-ultra",
+   "fossibot-f3600-pro"
+  ],
+  [
+   "ecoflow-delta-3-ultra",
    "growatt-helios-3600"
   ],
   [
@@ -737,10 +1047,6 @@
   [
    "ecoflow-delta-3",
    "oupes-mega-1"
-  ],
-  [
-   "ecoflow-delta-3",
-   "oupes-mega-1-lite"
   ],
   [
    "ecoflow-delta-3000-gen4",
@@ -903,6 +1209,10 @@
    "pecron-e3800lfp"
   ],
   [
+   "fossibot-f3600-pro",
+   "vtoman-flashspeed-pro-3600"
+  ],
+  [
    "fossibot-f7200",
    "jackery-explorer-5000-plus"
   ],
@@ -1005,6 +1315,14 @@
   [
    "oupes-guardian-6000-v2",
    "pecron-f5000lfp"
+  ],
+  [
+   "oupes-mega-1-lite",
+   "pecron-e1000lfp"
+  ],
+  [
+   "oupes-mega-1",
+   "pecron-e1000lfp"
   ],
   [
    "pecron-e1000lfp",

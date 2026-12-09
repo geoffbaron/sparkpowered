@@ -71,7 +71,7 @@ const OTHER: Removed[] = [
   { source: "/news", destination: HOME },
   // "Best" lists with no hands-on testing behind them.
   { source: "/best-portable-power-stations", destination: BACKUP },
-  { source: "/best-power-station-for-cpap", destination: OUTAGE },
+  { source: "/best-power-station-for-cpap", destination: "/best/power-station-for-cpap" },
   { source: "/black-friday-deals", destination: BACKUP },
   // E-bikes.
   { source: "/e-bikes", destination: HOME },
@@ -97,16 +97,14 @@ const OTHER: Removed[] = [
   { source: "/christmas-lights-cost", destination: HOME },
   { source: "/space-heater-cost", destination: OUTAGE },
   // Brand-vs-brand comparisons that are not about home backup.
-  { source: "/compare/ecoflow-delta-3-plus-vs-anker-solix-c1000-gen-2", destination: "/power-stations/anker-solix-c1000-gen-2/what-it-runs" },
+  { source: "/compare/ecoflow-delta-3-plus-vs-anker-solix-c1000-gen-2", destination: "/compare/anker-solix-c1000-gen2-vs-ecoflow-delta-3-plus" },
   { source: "/compare/jackery-vs-ecoflow", destination: "/compare" },
   { source: "/compare/ecoflow-vs-bluetti", destination: "/compare" },
-  { source: "/compare/bluetti-ac180-vs-jackery-explorer-1000-v2", destination: "/power-stations/bluetti-ac180/what-it-runs" },
-  { source: "/compare/ecoflow-delta-3-max-vs-jackery-explorer-2000-v2", destination: "/power-stations/anker-solix-c2000-gen-2/what-it-runs" },
   { source: "/compare/tesla-powerwall-3-vs-enphase-iq-battery-5p", destination: HOME_BATTERY },
-  { source: "/compare/bluetti-ac180-vs-elite-100-v2", destination: "/power-stations/bluetti-ac180/what-it-runs" },
+  { source: "/compare/bluetti-ac180-vs-elite-100-v2", destination: "/compare/bluetti-ac180-vs-bluetti-elite-100-v2" },
   { source: "/compare/bluetti-elite-200-v2-vs-elite-300", destination: "/power-stations/bluetti-elite-300/what-it-runs" },
   { source: "/compare/bluetti-elite-200-v2-vs-ac200l", destination: "/power-stations/bluetti-elite-200-v2/what-it-runs" },
-  { source: "/compare/ecoflow-delta-pro-3-vs-anker-solix-f3800-plus", destination: "/compare/anker-solix-vs-ecoflow" },
+  { source: "/compare/ecoflow-delta-pro-3-vs-anker-solix-f3800-plus", destination: "/compare/anker-solix-f3800-plus-vs-ecoflow-delta-pro-3" },
 ];
 
 /** Fixed addresses. */

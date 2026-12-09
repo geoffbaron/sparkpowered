@@ -142,9 +142,12 @@ export function RunTable({ s, rows = runTable(s) }: { s: Station; rows?: RunRow[
 }
 
 /** "See today's price at <maker>": tracked only when the maker is a partner. */
+/** One look for every store link, partner or not, so lists don't visibly favour partners. */
+const STORE_LINK_CLASS = "underline underline-offset-2 text-stone-800 hover:text-spark-orange";
+
 export function StoreLink({ s, className }: { s: Station; className?: string }) {
   return (
-    <PlainLink href={s.makerUrl} className={className}>
+    <PlainLink href={s.makerUrl} className={className ?? STORE_LINK_CLASS}>
       See today&apos;s price at {BRAND_NAME[s.brand]}
     </PlainLink>
   );

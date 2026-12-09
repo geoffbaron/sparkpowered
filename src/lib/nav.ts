@@ -30,8 +30,18 @@ export const NAV_GROUPS: NavGroup[] = [
       { href: "/power-station-for-refrigerator", label: "Refrigerator" },
       { href: "/battery-calculator", label: "Home battery size" },
       { href: "/generator-runtime-calculator", label: "Generator runtime" },
-      { href: "/compare", label: "Comparisons" },
       { href: "/questions/home-batteries-backup", label: "Questions answered" },
+    ],
+  },
+  {
+    id: "stations",
+    hub: { href: "/power-stations", label: "Every power station, by size" },
+    label: "Power stations",
+    links: [
+      { href: "/power-stations/finder", label: "Power station finder" },
+      { href: "/power-stations/runtime-calculator", label: "Run time calculator" },
+      { href: "/best", label: "Best lists, method shown" },
+      { href: "/compare", label: "Comparisons" },
     ],
   },
 ];

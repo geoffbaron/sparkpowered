@@ -9,7 +9,7 @@ import { ConflictList, RunTable, SpecTable, StoreLink } from "@/components/stati
 import { STATIONS } from "@/data/stations";
 import {
   BRAND_NAME, OLD_WHAT_IT_RUNS, PAGE_STATIONS, STATIONS_PAGES_UPDATED, device, differences, fmtHours, fmtW, fmtWh,
-  pageStation, pairsFor, rivalOf, runRow, runTable, sourcesFor, specNum, stationName, stationPath,
+  hasComparePage, pageStation, rivalsFor, rivalOf, runRow, runTable, sourcesFor, specNum, stationName, stationPath,
 } from "@/lib/stations";
 import { alternativesPath, hasAlternativesPage } from "@/lib/station-pages";
 import { pageMetadata } from "@/lib/seo";
@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!s) return {};
   const fridge = runRow(s, device("fridge"))!;
   return pageMetadata({
-    title: `${stationName(s)}: Specs, Run Times and Rivals`,
+    title: `${stationName(s)} Specs: Solar Input, Weight, Run Times`,
     description: `${stationName(s)}: ${fmtWh(specNum(s, "capacityWh")!)}, ${fmtW(specNum(s, "acContinuousW")!)} continuous. Runs a typical fridge ${fmtHours(fridge.hours)} (estimate, working shown). Every spec linked to ${BRAND_NAME[s.brand]}'s own page or manual.`,
     path: stationPath(s.id),
     type: "article",
@@ -53,25 +53,29 @@ export default async function StationPage({ params }: Props) {
   const chem = s.specs.chemistry?.v;
   const cycles = specNum(s, "cycles");
   const batteries = ((s.specs.compatibleBatteries?.v as string[] | null) ?? []).map((b) => STATIONS.find((x) => x.id === b)).filter((x) => !!x);
-  const rivals = pairsFor(s.id).map((p) => ({ p, r: pageStation(rivalOf(p, s.id))! }));
+  const solar = specNum(s, "solarInputW");
+  const weight = specNum(s, "weightLb");
+  const rivals = rivalsFor(s.id).map((p) => ({ p, r: pageStation(rivalOf(p, s.id))! }));
 
   return (
     <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
       <Breadcrumbs items={[{ name: "Power stations", path: "/power-stations" }, { name, path }]} />
       <header className="mb-6">
         <p className="text-sm font-semibold uppercase tracking-wide text-spark-amber mb-3">{s.kind === "home-backup" ? "Home backup battery" : "Portable power station"}</p>
-        <h1 className="text-3xl sm:text-4xl font-extrabold leading-tight">{name}: specs, run times and rivals</h1>
+        <h1 className="text-3xl sm:text-4xl font-extrabold leading-tight">{name} specs: solar input, weight and run times</h1>
       </header>
       <Byline
         path={path}
         updated={STATIONS_PAGES_UPDATED}
-        article={{ headline: `${name}: specs, run times and rivals`, description: `${name} specs from the maker, with estimated run times for outage loads.` }}
+        article={{ headline: `${name} specs: solar input, weight and run times`, description: `${name} specs from the maker, with estimated run times for outage loads.` }}
       />
       <QuickAnswer>
         <p>
           The {name} stores {fmtWh(cap)}
           {chem ? ` (${chem}${cycles ? `, rated ${cycles.toLocaleString("en-US")} cycles` : ""})` : ""} and puts out {fmtW(cont)} continuous
-          {surge ? `, ${fmtW(surge)} surge` : ""}. In an outage that runs a typical fridge {fmtHours(fridge.hours)}
+          {surge ? `, ${fmtW(surge)} surge` : ""}
+          {solar ? `. It takes up to ${fmtW(solar)} of solar` : ""}
+          {weight ? `${solar ? " and weighs" : ". It weighs"} ${weight} lb` : ""}. In an outage that runs a typical fridge {fmtHours(fridge.hours)}
           {fridge.fit === "runs" ? "" : fridge.fit === "start-unconfirmed" ? " if it can start it, which the stated specs do not confirm" : ""}, and a CPAP with its heated
           humidifier {fmtHours(cpap.hours)}. These are estimates: {fridge.working.replace(/ = [^=]*$/, "")} for the fridge.
         </p>
@@ -80,6 +84,13 @@ export default async function StationPage({ params }: Props) {
           {tooBig.length ? `Too big for it: ${list(tooBig)}.` : "Every load in the table below fits its output."}
         </p>
       </QuickAnswer>
+      {s.manualUrl && (
+        <p className="text-sm mb-6">
+          <a href={s.manualUrl} target="_blank" rel="noopener" className="underline underline-offset-2 text-stone-800 hover:text-spark-orange">
+            Manual (PDF) from {BRAND_NAME[s.brand]}<span className="sr-only"> (opens in a new tab)</span>
+          </a>
+        </p>
+      )}
 
       <Section title={`What the ${name} runs, and for how long`}>
         <RunTable s={s} rows={rows} />
@@ -121,9 +132,15 @@ export default async function StationPage({ params }: Props) {
               const loses = d.filter((x) => x.winner.id === r.id).map((x) => x.row.phrase!);
               return (
                 <li key={p.slug} className="bg-surface rounded-xl border border-black/8 p-4">
-                  <Link href={`/compare/${p.slug}`} className="font-semibold underline underline-offset-2 hover:text-spark-orange">
-                    {name} vs {stationName(r)}
-                  </Link>
+                  {hasComparePage(p) ? (
+                    <Link href={`/compare/${p.slug}`} className="font-semibold underline underline-offset-2 hover:text-spark-orange">
+                      {name} vs {stationName(r)}
+                    </Link>
+                  ) : (
+                    <Link href={stationPath(r.id)} className="font-semibold underline underline-offset-2 hover:text-spark-orange">
+                      {stationName(r)}
+                    </Link>
+                  )}
                   <span className="block text-sm text-stone-700 mt-1">
                     {wins.length ? `The ${name} has ${list(wins)}. ` : ""}
                     {loses.length ? `The ${stationName(r)} has ${list(loses)}.` : ""}

@@ -58,7 +58,7 @@ export default function CompareIndex() {
       </ul>
       <h2 className="text-2xl font-bold mt-12 mb-2">Every same-size match-up in the database</h2>
       <p className="text-sm text-muted mb-4">
-        {PAIRS.length} pairs, each within 25% of the other&apos;s capacity and 30% of its price at the makers&apos; US stores, with at least three specs that differ by 10% or more.
+        {PAIRS.length} pairs, each within 25% of the other&apos;s capacity and 30% of its price at the makers&apos; US stores, with at least three specs that differ by 10% or more, and that people search for head to head.
       </p>
       {SIZE_BANDS.map(([label, lo, hi]) => {
         const inBand = PAIRS.filter((p) => { const c = specNum(pageStation(p.a)!, "capacityWh")!; return c >= lo && c < hi; });

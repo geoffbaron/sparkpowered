@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { REMOVED } from "../src/lib/removed";
@@ -5,7 +6,7 @@ import { ROUTES } from "../src/lib/seo";
 import { STATION_ROUTES } from "../src/lib/station-routes";
 import { BEST_LISTS, rankBest } from "../src/lib/station-best";
 import { ALT_PAGES, RUN_PAGES } from "../src/lib/station-pages";
-import { PAGE_STATIONS, PAIRS, differences, device, pageStation, runRow, specNum, stationName } from "../src/lib/stations";
+import { PAGE_STATIONS, PAIRS, RIVALS, differences, device, pageStation, runRow, specNum, stationName } from "../src/lib/stations";
 
 test("station routes are unique and don't collide with redirects or hand-built pages", () => {
   const routes = STATION_ROUTES();
@@ -16,7 +17,7 @@ test("station routes are unique and don't collide with redirects or hand-built p
     assert.ok(!redirected.has(r), `${r} is a redirect source`);
     assert.ok(!built.has(r) || r === "/compare", `${r} already in ROUTES`);
   }
-  assert.ok(routes.length > 300, `only ${routes.length} routes`);
+  assert.ok(routes.length > 200, `only ${routes.length} routes`);
 });
 
 test("every model page has capacity and continuous output", () => {
@@ -35,6 +36,15 @@ test("pairs are same size and differ on at least three specs", () => {
     assert.ok(Math.max(ca, cb) / Math.min(ca, cb) <= 1.25, p.slug);
     assert.ok(differences(a, b).length >= 3, `${p.slug} differs on ${differences(a, b).length}`);
     assert.ok(p.a < p.b, p.slug);
+  }
+});
+
+test("every head-to-head page is a searched pair, and a rival", () => {
+  const ev = JSON.parse(readFileSync(new URL("../data/station-pair-searches.json", import.meta.url), "utf8"));
+  const rivals = new Set(RIVALS.map((p) => p.slug));
+  for (const p of PAIRS) {
+    assert.ok((ev[`${p.a} vs ${p.b}`] ?? []).length > 0, `${p.slug} has no search`);
+    assert.ok(rivals.has(p.slug), `${p.slug} is not a rival`);
   }
 });
 

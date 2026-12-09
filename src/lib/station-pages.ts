@@ -6,7 +6,7 @@
  */
 
 import intent from "@/data/stations/search-intent.json";
-import { OLD_WHAT_IT_RUNS, isPageStation, pairsFor } from "@/lib/stations";
+import { OLD_WHAT_IT_RUNS, isPageStation, rivalsFor } from "@/lib/stations";
 
 interface Intent {
   checked: string;
@@ -49,7 +49,7 @@ export const runPagesFor = (id: string) => RUN_PAGES.filter((p) => p.id === id);
 
 /** Alternatives pages: searched, and at least three same-band rivals to list. */
 export const ALT_PAGES = Object.entries(I.models)
-  .filter(([id, m]) => isPageStation(id) && (m.alternatives?.length ?? 0) > 0 && pairsFor(id).length >= 3)
+  .filter(([id, m]) => isPageStation(id) && (m.alternatives?.length ?? 0) > 0 && rivalsFor(id).length >= 3)
   .map(([id, m]) => ({ id, queries: m.alternatives! }));
 
 export const hasAlternativesPage = (id: string) => ALT_PAGES.some((p) => p.id === id);

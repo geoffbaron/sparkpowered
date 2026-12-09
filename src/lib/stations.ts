@@ -126,12 +126,19 @@ export function fitWhy(s: Station, d: Device, fit: Fit): string {
 
 export type Pair = { a: string; b: string; slug: string };
 
-/** Same size, same price band, numbers that differ: chosen by scripts/station-pairs.mjs. */
+/** Same size, same price band, numbers that differ, and searched head to head: chosen by scripts/station-pairs.mjs. */
 export const PAIRS: Pair[] = (pairs as unknown as { pairs: [string, string][] }).pairs
   .filter(([a, b]) => isPageStation(a) && isPageStation(b))
   .map(([a, b]) => ({ a, b, slug: `${a}-vs-${b}` }))
   // Keep the Nov 24 2026 cuts: a comparison that was removed and redirected stays removed.
   .filter((p) => !REMOVED_SOURCES.has(`/compare/${p.slug}`));
+
+/** Every same-size, same-price-band rival (model and alternatives pages). Only those in PAIRS get a /compare page. */
+export const RIVALS: Pair[] = (pairs as unknown as { rivals: [string, string][] }).rivals
+  .filter(([a, b]) => isPageStation(a) && isPageStation(b))
+  .map(([a, b]) => ({ a, b, slug: `${a}-vs-${b}` }));
+export const rivalsFor = (id: string) => RIVALS.filter((p) => p.a === id || p.b === id);
+export const hasComparePage = (p: Pair) => PAIRS.some((x) => x.slug === p.slug);
 
 export const pairBySlug = (slug: string) => PAIRS.find((p) => p.slug === slug) ?? null;
 export const pairsFor = (id: string) => PAIRS.filter((p) => p.a === id || p.b === id);
@@ -251,3 +258,27 @@ export const slimStations = (): SlimStation[] =>
 
 export const slimDevices = (): SlimDevice[] =>
   DEVICES.map((d) => ({ id: d.id, label: d.label, avgW: Math.round(d.avgW * 10) / 10, runW: d.runW, startW: d.startW }));
+
+/** What each spec difference is good for, in an outage. Used for the "pick it for" lines. */
+export const USE_FOR: Record<string, string> = {
+  capacityWh: "longer outages on one charge",
+  acContinuousW: "bigger loads like a space heater or microwave",
+  acSurgeW: "starting motors like a fridge or sump pump",
+  acOutlets: "running more things without a power strip",
+  solarInputW: "refilling from solar in a multi-day outage",
+  acChargeTimeMin: "topping up fast before a storm",
+  upsMs: "keeping a CPAP or computer on when the power cuts",
+  weightLb: "carrying it",
+  maxCapacityWh: "adding batteries later",
+  warrantyYears: "a longer warranty",
+};
+
+const is240 = (s: Station) => /240/.test(String(specValue(s, "acVolts") ?? ""));
+
+/** Up to three uses where `a` beats `b` by 10% or more, biggest gaps first, plus 240 V if only `a` has it. */
+export function pickFor(a: Station, b: Station): string[] {
+  const gap = (x: { va: number; vb: number }) => Math.max(x.va, x.vb) / Math.max(1, Math.min(x.va, x.vb));
+  const wins = differences(a, b).filter((x) => x.winner.id === a.id).sort((x, y) => gap(y) - gap(x)).map((x) => USE_FOR[x.row.key]).filter(Boolean);
+  if (is240(a) && !is240(b)) wins.unshift("240 V loads like a well pump or a transfer switch");
+  return wins.slice(0, 3);
+}

@@ -20,4 +20,4 @@ Traffic: LastLap, last 90 days, 996 visitors. Top pages: / (319), /off-grid-sola
 | 8 | `/methodology` | Covers energy prices, solar and the Go Electric planner | Already updated on the branch with the station database section; drop the Go Electric section if #3 goes | One real "how we get the numbers" page |
 
 ## Not touched
-- Nov 24 redirects stay as they are, including `/best-power-station-for-cpap` and `/best-portable-power-stations`. The new data-built lists live at `/best/<slug>` (e.g. `/best/power-station-for-cpap`), so Geoff should confirm he wants a CPAP list back at all (it was cut on Nov 24).
+- Nov 24 redirects stay, except five that now point at the new data pages (Geoff OK'd the Phase 2/3 pages on Dec 9): `/best-power-station-for-cpap` to `/best/power-station-for-cpap`, and four old `/compare/...` addresses to the matching new head-to-heads (two of them now serve the new page directly).

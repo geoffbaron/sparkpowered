@@ -6,9 +6,9 @@ import { AffiliateDisclosure } from "@/components/affiliate";
 import { Breadcrumbs, Disclaimer, RelatedLinks, Section, Sources } from "@/components/content";
 import { QuickAnswer } from "@/components/guide-ui";
 import { StoreLink } from "@/components/stations";
-import { ALT_PAGES, INTENT_CHECKED, alternativesPath } from "@/lib/station-pages";
+import { ALT_PAGES, alternativesPath } from "@/lib/station-pages";
 import {
-  COMPARE_ROWS, STATIONS_PAGES_UPDATED, differences, pageStation, pairsFor, rivalOf, sourcesFor, stationName, stationPath,
+  COMPARE_ROWS, STATIONS_PAGES_UPDATED, differences, hasComparePage, pageStation, rivalsFor, rivalOf, sourcesFor, stationName, stationPath,
 } from "@/lib/stations";
 import { pageMetadata } from "@/lib/seo";
 
@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
   const s = pageStation(id);
   if (!s || !ALT_PAGES.some((p) => p.id === id)) return {};
-  const n = pairsFor(id).length;
+  const n = rivalsFor(id).length;
   return pageMetadata({
     title: `${stationName(s)} Alternatives: ${n} Same-Size Rivals`,
     description: `${n} power stations the same size and price band as the ${stationName(s)}, and the specs where each one beats it or falls short, from the makers' own figures.`,
@@ -38,7 +38,7 @@ export default async function AlternativesPage({ params }: Props) {
   if (!page || !s) notFound();
   const name = stationName(s);
   const path = alternativesPath(id);
-  const rivals = pairsFor(id).map((p) => ({ p, r: pageStation(rivalOf(p, id))! }));
+  const rivals = rivalsFor(id).map((p) => ({ p, r: pageStation(rivalOf(p, id))! }));
   const title = `${name} alternatives`;
 
   return (
@@ -91,13 +91,15 @@ export default async function AlternativesPage({ params }: Props) {
         <p className="text-xs text-muted mt-3">Listed: models within 25% of its capacity and 30% of its price at the maker&apos;s US store, where at least three specs differ by 10% or more. All brands we track are included, partner or not.</p>
       </Section>
 
+      {rivals.some(({ p }) => hasComparePage(p)) && (
       <Section title="Head to head">
         <ul className="list-disc pl-5 space-y-1">
-          {rivals.map(({ p, r }) => (
+          {rivals.filter(({ p }) => hasComparePage(p)).map(({ p, r }) => (
             <li key={p.slug}><Link href={`/compare/${p.slug}`} className="underline underline-offset-2">{name} vs {stationName(r)}</Link></li>
           ))}
         </ul>
       </Section>
+      )}
 
       <Section title="Where to buy">
         <AffiliateDisclosure className="mb-4" />
@@ -105,7 +107,7 @@ export default async function AlternativesPage({ params }: Props) {
           {[s, ...rivals.map((x) => x.r)].map((x) => <li key={x.id}><StoreLink s={x} /> ({stationName(x)})</li>)}
         </ul>
       </Section>
-      <p className="text-xs text-muted mt-6">Page built because people search for it: {page.queries.map((q) => `"${q}"`).join(", ")} (Google suggestions, checked {INTENT_CHECKED}).</p>
+      {/* Built because people search for it: see page.queries (Google suggestions, checked INTENT_CHECKED). */}
       <Disclaimer>Specs from the makers&apos; US pages and manuals on the dates in the sources. I haven&apos;t tested these units.</Disclaimer>
       <RelatedLinks links={[{ href: stationPath(id), label: name, desc: "Every spec, sourced, and what it runs" }, { href: "/power-stations/finder", label: "Power station finder", desc: "Four questions, three that fit" }]} />
       <Sources checked={STATIONS_PAGES_UPDATED} items={sourcesFor([s, ...rivals.map((x) => x.r)])} />
